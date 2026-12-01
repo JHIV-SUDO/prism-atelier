@@ -127,7 +127,7 @@
  let presets = DEFAULT_PRESETS, currentPresetId = 'prism-nature-lavender';
  let qaIssues = [];
 
- const clone = x => structuredClone(x);
+ const clone = x => typeof structuredClone === 'function' ? structuredClone(x) : JSON.parse(JSON.stringify(x));
  const signature = () => JSON.stringify(edits);
  const dirty = () => !!project && signature() !== saved;
 
@@ -352,6 +352,68 @@
   return '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(cloneSvg);
  }
 
+ function showMobileExportModal({ title, pngDataUrl, svgText, filename, blobUrl }) {
+  let modal = document.getElementById('ac-export-modal');
+  if (!modal) {
+   modal = document.createElement('div');
+   modal.id = 'ac-export-modal';
+   modal.className = 'ac-export-modal';
+   modal.innerHTML = `<div class="ac-export-card" role="dialog" aria-modal="true"><div class="ac-export-head"><b id="ac-exp-title"></b><button type="button" id="ac-exp-close" aria-label="关闭">×</button></div><div id="ac-exp-body" class="ac-export-body"></div></div>`;
+   modal.onclick = e => { if (e.target === modal) modal.hidden = true; };
+   modal.querySelector('#ac-exp-close').onclick = () => { modal.hidden = true; };
+   document.body.append(modal);
+  }
+  modal.querySelector('#ac-exp-title').textContent = title;
+  const body = modal.querySelector('#ac-exp-body');
+  body.replaceChildren();
+  if (pngDataUrl) {
+   const tip = document.createElement('p');
+   tip.className = 'ac-exp-tip';
+   tip.textContent = '华为 / 安卓 / 微信浏览器可直接「长按下方高清图片」保存到相册或转发给好友：';
+   const img = document.createElement('img');
+   img.src = pngDataUrl;
+   img.alt = filename;
+   img.className = 'ac-exp-preview';
+   const row = document.createElement('div');
+   row.className = 'ac-exp-actions';
+   const dl = document.createElement('a');
+   dl.href = blobUrl || pngDataUrl;
+   dl.download = filename;
+   dl.className = 'button primary';
+   dl.textContent = '直接下载 PNG 文件 ↗';
+   row.append(dl);
+   body.append(tip, img, row);
+  } else if (svgText) {
+   const tip = document.createElement('p');
+   tip.className = 'ac-exp-tip';
+   tip.textContent = '如手机微信拦截文件下载，可点击右上角「用浏览器打开」或直接复制 SVG 矢量源码：';
+   const row = document.createElement('div');
+   row.className = 'ac-exp-actions';
+   const dl = document.createElement('a');
+   dl.href = blobUrl;
+   dl.download = filename;
+   dl.className = 'button primary';
+   dl.textContent = '下载 SVG 矢量文件 ↗';
+   const copyBtn = document.createElement('button');
+   copyBtn.type = 'button';
+   copyBtn.className = 'button';
+   copyBtn.textContent = '复制 SVG 源码';
+   copyBtn.onclick = async () => {
+    try {
+     await navigator.clipboard.writeText(svgText);
+     copyBtn.textContent = '✓ 已复制 SVG 源码';
+    } catch {
+     const ta = document.createElement('textarea');
+     ta.value = svgText; document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
+     copyBtn.textContent = '✓ 已复制 SVG 源码';
+    }
+   };
+   row.append(dl, copyBtn);
+   body.append(tip, row);
+  }
+  modal.hidden = false;
+ }
+
  async function exportCloudFile(format) {
   if (format === 'pptx' || format === 'pdf' || format === 'zip') {
    status('云端免后端模式支持直接导出 SVG 矢量图与 2× 高清 PNG；原生可编辑 PPTX 请在本地运行「启动Agent工作台.cmd」导出。', true);
@@ -366,13 +428,16 @@
    a.href = url; a.download = `${safeName}-academic.svg`; a.textContent = `下载矢量图 · ${a.download} ↗`;
    $('download-result').replaceChildren(a);
    a.click();
+   if (window.innerWidth <= 900 || /MicroMessenger|HuaweiBrowser|HarmonyOS|Android/i.test(navigator.userAgent)) {
+    showMobileExportModal({ title: `矢量图导出 (${Math.round(blob.size / 1024)} KB)`, svgText: cleanSvg, filename: a.download, blobUrl: url });
+   }
    status(`已导出修改后的矢量 SVG（${Math.round(blob.size / 1024)} KB）。`);
    return;
   }
   if (format === 'png') {
    status('正在渲染 2× 高清 PNG…');
    const vb = svg.viewBox.baseVal;
-   const outW = 2400;
+   const outW = window.innerWidth <= 760 ? 1800 : 2400;
    const outH = Math.max(200, Math.round(outW * (vb.height / vb.width)));
    const svgBlob = new Blob([cleanSvg], { type: 'image/svg+xml;charset=utf-8' });
    const svgUrl = URL.createObjectURL(svgBlob);
@@ -386,13 +451,15 @@
     ctx.fillStyle = '#FFFFFF';
     ctx.fillRect(0, 0, outW, outH);
     ctx.drawImage(img, 0, 0, outW, outH);
+    const pngDataUrl = canvas.toDataURL('image/png');
     const pngBlob = await new Promise(res => canvas.toBlob(res, 'image/png'));
-    const pngUrl = URL.createObjectURL(pngBlob);
+    const pngUrl = pngBlob ? URL.createObjectURL(pngBlob) : pngDataUrl;
     const a = document.createElement('a');
     a.href = pngUrl; a.download = `${safeName}-academic-2x.png`; a.textContent = `下载高清 PNG · ${a.download} ↗`;
     $('download-result').replaceChildren(a);
     a.click();
-    status(`已导出 2× 高清 PNG（${outW}×${outH}，${Math.round(pngBlob.size / 1024)} KB）。`);
+    showMobileExportModal({ title: `2× 高清 PNG (${outW}×${outH})`, pngDataUrl, filename: a.download, blobUrl: pngUrl });
+    status(`已生成 2× 高清 PNG（${outW}×${outH}，手机可直接长按图片保存到相册）。`);
    } finally {
     URL.revokeObjectURL(svgUrl);
    }
@@ -1331,25 +1398,58 @@
   }
  }
 
- /* ==================== Pointer Drag, Pan, Zoom & Keyboard ==================== */
+ /* ==================== Pointer Drag, Touch Pan, Pinch-Zoom & Keyboard ==================== */
  function point(e) {
   return new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
  }
 
+ // Multi-touch pinch-to-zoom & single-finger blank-area pan for Android / HarmonyOS / iOS
+ const activeTouches = new Map();
+ let pinch = null;
+
  $('viewport').addEventListener('pointerdown', e => {
-  if (spaceDown || e.button === 1) {
+  if (e.pointerType === 'touch') {
+   activeTouches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+   if (activeTouches.size === 2) {
+    if (drag) finishDrag(true);
+    pan = null;
+    const [p1, p2] = [...activeTouches.values()];
+    pinch = { dist: Math.hypot(p2.x - p1.x, p2.y - p1.y) || 1, startZoom: zoom };
+    return;
+   }
+  }
+  const hitAsset = e.target.closest && e.target.closest('[data-asset-key]');
+  if (spaceDown || e.button === 1 || (e.pointerType === 'touch' && !hitAsset)) {
    e.preventDefault();
    pan = { pointer: e.pointerId, sx: e.clientX, sy: e.clientY, sl: $('viewport').scrollLeft, st: $('viewport').scrollTop };
-   $('viewport').setPointerCapture(e.pointerId);
+   try { $('viewport').setPointerCapture(e.pointerId); } catch {}
    $('viewport').style.cursor = 'grabbing';
   }
  });
  $('viewport').addEventListener('pointermove', e => {
+  if (e.pointerType === 'touch' && activeTouches.has(e.pointerId)) {
+   activeTouches.set(e.pointerId, { x: e.clientX, y: e.clientY });
+   if (pinch && activeTouches.size === 2) {
+    e.preventDefault();
+    const [p1, p2] = [...activeTouches.values()];
+    const curDist = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+    if (curDist > 10) setZoom(pinch.startZoom * (curDist / pinch.dist));
+    return;
+   }
+  }
   if (!pan || pan.pointer !== e.pointerId) return;
   $('viewport').scrollLeft = pan.sl - (e.clientX - pan.sx);
   $('viewport').scrollTop = pan.st - (e.clientY - pan.sy);
  });
- const endPan = () => { if (!pan) return; pan = null; $('viewport').style.cursor = spaceDown ? 'grab' : ''; };
+ const endPan = e => {
+  if (e && e.pointerType === 'touch') {
+   activeTouches.delete(e.pointerId);
+   if (activeTouches.size < 2) pinch = null;
+  }
+  if (!pan || (e && pan.pointer !== e.pointerId)) return;
+  pan = null;
+  $('viewport').style.cursor = spaceDown ? 'grab' : '';
+ };
  $('viewport').addEventListener('pointerup', endPan);
  $('viewport').addEventListener('pointercancel', endPan);
 
@@ -1368,7 +1468,7 @@
  });
 
  $('drawing').addEventListener('pointerdown', e => {
-  if (busy || !svg || e.button !== 0 || spaceDown) return;
+  if (busy || !svg || e.button !== 0 || spaceDown || pinch || activeTouches.size >= 2) return;
   const node = e.target.closest('[data-asset-key]');
   if (!node) return;
   const key = node.getAttribute('data-asset-key');
@@ -1377,13 +1477,27 @@
   e.preventDefault();
   if (e.shiftKey) { select(id, true); return; }
   if (!selected.has(id)) select(id);
-  drag = { pointer: e.pointerId, start: point(e), before: clone(edits), keys: selectedKeys() };
-  $('drawing').setPointerCapture(e.pointerId);
+  const isTouch = e.pointerType === 'touch';
+  drag = {
+   pointer: e.pointerId,
+   start: point(e),
+   startClient: { x: e.clientX, y: e.clientY },
+   moved: !isTouch,
+   isTouch,
+   before: clone(edits),
+   keys: selectedKeys()
+  };
+  try { $('drawing').setPointerCapture(e.pointerId); } catch {}
   $('drawing').classList.add('dragging');
  });
 
  $('drawing').addEventListener('pointermove', e => {
-  if (!drag || drag.pointer !== e.pointerId) return;
+  if (!drag || drag.pointer !== e.pointerId || pinch) return;
+  if (!drag.moved) {
+   const dist = Math.hypot(e.clientX - drag.startClient.x, e.clientY - drag.startClient.y);
+   if (dist < 8) return;
+   drag.moved = true;
+  }
   const p = point(e);
   let dx = p.x - drag.start.x;
   let dy = p.y - drag.start.y;
@@ -1400,9 +1514,9 @@
   const d = drag;
   drag = null;
   $('drawing').classList.remove('dragging');
-  if ($('drawing').hasPointerCapture(d.pointer)) $('drawing').releasePointerCapture(d.pointer);
+  try { if ($('drawing').hasPointerCapture(d.pointer)) $('drawing').releasePointerCapture(d.pointer); } catch {}
   if (cancel) { edits = d.before; allApply(); }
-  else { checkpoint(d.before); properties(); }
+  else if (d.moved) { checkpoint(d.before); properties(); }
  }
 
  $('drawing').addEventListener('pointerup', () => finishDrag());

@@ -176,12 +176,18 @@
     $('next-chart').disabled = index === sequence.length - 1;
     $('prev-chart').onclick = () => showDetail(sequence[index - 1]?.code);
     $('next-chart').onclick = () => showDetail(sequence[index + 1]?.code);
-    if (!$('detail').open) {
+    const dlg = $('detail');
+    if (!dlg.open) {
       returnFocus = document.activeElement;
-      $('detail').showModal();
+      if (typeof dlg.showModal === 'function') {
+        try { dlg.showModal(); } catch { dlg.setAttribute('open', ''); dlg.classList.add('ac-dialog-fallback'); }
+      } else {
+        dlg.setAttribute('open', '');
+        dlg.classList.add('ac-dialog-fallback');
+      }
       document.body.style.overflow = 'hidden';
     }
-    $('detail').scrollTop = 0;
+    dlg.scrollTop = 0;
     if (updateHash && location.hash !== '#' + code) {
       try { history.replaceState(null, '', '#' + code); } catch { location.hash = code; }
     }
@@ -191,7 +197,19 @@
     try { history.replaceState(null, '', location.pathname + location.search); } catch { location.hash = ''; }
   }
 
-  $('close-detail').onclick = () => $('detail').close();
+  $('close-detail').onclick = () => {
+    const dlg = $('detail');
+    if (typeof dlg.close === 'function' && !dlg.classList.contains('ac-dialog-fallback')) {
+      dlg.close();
+    } else {
+      dlg.removeAttribute('open');
+      dlg.classList.remove('ac-dialog-fallback');
+      document.body.style.overflow = '';
+      current = null;
+      clearHash();
+      if (returnFocus?.isConnected) returnFocus.focus();
+    }
+  };
   $('detail').addEventListener('close', () => {
     document.body.style.overflow = '';
     current = null;
