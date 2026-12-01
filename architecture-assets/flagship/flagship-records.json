@@ -1,0 +1,1542 @@
+[
+  {
+    "code": "PA-001",
+    "id": "flagship.vla-world-model",
+    "title": "具身 VLA 视觉语言动作世界模型闭环总览",
+    "domain": "具身智能",
+    "family": "composite",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-001/preview.png",
+    "directory": "architecture/flagship/pa-001",
+    "tags": [
+      "flagship",
+      "具身智能",
+      "VLA",
+      "world-model",
+      "CVPR",
+      "RSS",
+      "closed-loop"
+    ],
+    "links": {
+      "SVG": "flagship/pa-001/diagram.svg",
+      "使用说明": "flagship/pa-001/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-001/guide.json",
+      "结构配置": "flagship/pa-001/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.vla-world-model",
+      "display_code": "PA-001",
+      "title": "具身 VLA 视觉语言动作世界模型闭环总览",
+      "summary": "CVPR / RSS 具身智能顶会总览架构：左侧多模态观测、中部跨模态世界模型潜动力学、右侧流匹配扩散动作头与安全护盾，底部 50 Hz 闭环视觉与力控反馈。",
+      "suitable_for": [
+        "适用于「具身智能」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "标题与图谱导航：顶栏框架定位",
+        "多模态观测输入：三路传感器输入：多视角图像、任务指令与本体状态",
+        "跨模态世界模型骨干：视觉语言桥接与潜在世界状态演进",
+        "扩散动作头与执行器：条件流匹配动作块预测与机器人闭环执行",
+        "主干数据流与闭环反馈：前向特征传递与在线视觉本体闭环回流"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "标题与图谱导航",
+          "meaning": "顶栏框架定位",
+          "adaptation": "按你的论文方法替换「标题与图谱导航」内的模块名称与算子标签。"
+        },
+        {
+          "id": "obs",
+          "name": "多模态观测输入",
+          "meaning": "三路传感器输入：多视角图像、任务指令与本体状态",
+          "adaptation": "按你的论文方法替换「多模态观测输入」内的模块名称与算子标签。"
+        },
+        {
+          "id": "backbone",
+          "name": "跨模态世界模型骨干",
+          "meaning": "视觉语言桥接与潜在世界状态演进",
+          "adaptation": "按你的论文方法替换「跨模态世界模型骨干」内的模块名称与算子标签。"
+        },
+        {
+          "id": "policy",
+          "name": "扩散动作头与执行器",
+          "meaning": "条件流匹配动作块预测与机器人闭环执行",
+          "adaptation": "按你的论文方法替换「扩散动作头与执行器」内的模块名称与算子标签。"
+        },
+        {
+          "id": "connectors",
+          "name": "主干数据流与闭环反馈",
+          "meaning": "前向特征传递与在线视觉本体闭环回流",
+          "adaptation": "按你的论文方法替换「主干数据流与闭环反馈」内的模块名称与算子标签。"
+        },
+        {
+          "id": "footer",
+          "name": "验证指标与算力规范栏",
+          "meaning": "底部轻量化评价维度",
+          "adaptation": "按你的论文方法替换「验证指标与算力规范栏」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-002",
+    "id": "flagship.control-composite-adrc",
+    "title": "经典与现代复合闭环控制框图（PID / LQR / ESO 抗扰与稳定裕度）",
+    "domain": "自动控制原理",
+    "family": "control-loop",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-002/preview.png",
+    "directory": "architecture/flagship/pa-002",
+    "tags": [
+      "flagship",
+      "自动控制原理",
+      "IEEE-TAC",
+      "PID",
+      "LQR",
+      "ADRC",
+      "ESO",
+      "block-diagram"
+    ],
+    "links": {
+      "SVG": "flagship/pa-002/diagram.svg",
+      "使用说明": "flagship/pa-002/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-002/guide.json",
+      "结构配置": "flagship/pa-002/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.control-composite-adrc",
+      "display_code": "PA-002",
+      "title": "经典与现代复合闭环控制框图（PID / LQR / ESO 抗扰与稳定裕度）",
+      "summary": "自动控制原理与 IEEE TAC 顶刊级标准控制框图：规范呈现 Σ 求和点、前馈补偿、复合控制器、执行器饱和非线性、状态空间对象 G(s)、扩张状态观测器 ESO 及阶跃响应与稳定裕度小图。",
+      "suitable_for": [
+        "适用于「自动控制原理」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "自动控制标题栏：经典与现代复合闭环控制系统总览",
+        "参考输入与前馈补偿：目标轨迹 r(t) 与逆动力学前馈 G_ff(s)",
+        "复合反馈控制器：PID / LQR 状态反馈律与误差调节",
+        "执行器非线性饱和限幅：物理幅值与速率约束限幅环节",
+        "被控对象与未知外部扰动：状态空间动力学与外部负载扰动 d(t)"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "自动控制标题栏",
+          "meaning": "经典与现代复合闭环控制系统总览",
+          "adaptation": "按你的论文方法替换「自动控制标题栏」内的模块名称与算子标签。"
+        },
+        {
+          "id": "reference",
+          "name": "参考输入与前馈补偿",
+          "meaning": "目标轨迹 r(t) 与逆动力学前馈 G_ff(s)",
+          "adaptation": "按你的论文方法替换「参考输入与前馈补偿」内的模块名称与算子标签。"
+        },
+        {
+          "id": "controller",
+          "name": "复合反馈控制器",
+          "meaning": "PID / LQR 状态反馈律与误差调节",
+          "adaptation": "按你的论文方法替换「复合反馈控制器」内的模块名称与算子标签。"
+        },
+        {
+          "id": "actuator",
+          "name": "执行器非线性饱和限幅",
+          "meaning": "物理幅值与速率约束限幅环节",
+          "adaptation": "按你的论文方法替换「执行器非线性饱和限幅」内的模块名称与算子标签。"
+        },
+        {
+          "id": "plant",
+          "name": "被控对象与未知外部扰动",
+          "meaning": "状态空间动力学与外部负载扰动 d(t)",
+          "adaptation": "按你的论文方法替换「被控对象与未知外部扰动」内的模块名称与算子标签。"
+        },
+        {
+          "id": "output",
+          "name": "系统输出与频域/时域性能指标",
+          "meaning": "输出响应 y(t) 与稳定裕度阶跃响应对比小图",
+          "adaptation": "按你的论文方法替换「系统输出与频域/时域性能指标」内的模块名称与算子标签。"
+        },
+        {
+          "id": "observer",
+          "name": "状态与扰动观测反馈回路",
+          "meaning": "传感测量 H(s)、扩张状态观测器 ESO 与主动抗扰",
+          "adaptation": "按你的论文方法替换「状态与扰动观测反馈回路」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-003",
+    "id": "flagship.llm-disaggregated-inference",
+    "title": "大模型 PD 分离推理引擎与异构 GPU 分页显存调度架构",
+    "domain": "计算机",
+    "family": "layered-stack",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-003/preview.png",
+    "directory": "architecture/flagship/pa-003",
+    "tags": [
+      "flagship",
+      "计算机",
+      "OSDI",
+      "ASPLOS",
+      "LLM-Serving",
+      "PagedAttention",
+      "GPU-Systems"
+    ],
+    "links": {
+      "SVG": "flagship/pa-003/diagram.svg",
+      "使用说明": "flagship/pa-003/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-003/guide.json",
+      "结构配置": "flagship/pa-003/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.llm-disaggregated-inference",
+      "display_code": "PA-003",
+      "title": "大模型 PD 分离推理引擎与异构 GPU 分页显存调度架构",
+      "summary": "计算机系统顶会（OSDI / SOSP / ASPLOS）扁平学术风重制：三层清冽架构呈现 SLO 全局路由、Prefill/Decode 算力解耦、RDMA 零拷贝 KV 迁移与 PagedAttention 显存分页块网格。",
+      "suitable_for": [
+        "适用于「计算机」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "系统架构标题栏：大模型 PD 分离推理与异构 GPU 显存分页调度",
+        "全局控制面与 SLO 路由调度器：请求准入、前缀命中预测与 TTFT/TPOT 目标拆解",
+        "计算密集型 Prefill GPU 实例池：长上下文 Chunked Prefill 并行计算与 KV 生成",
+        "高速零拷贝 KV 迁移通道：NVLink / RDMA GPUDirect 层间异步流水传输",
+        "带宽密集型 Decode GPU 实例池：Continuous Batching、投机解码与流式 Token 输出"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "系统架构标题栏",
+          "meaning": "大模型 PD 分离推理与异构 GPU 显存分页调度",
+          "adaptation": "按你的论文方法替换「系统架构标题栏」内的模块名称与算子标签。"
+        },
+        {
+          "id": "router",
+          "name": "全局控制面与 SLO 路由调度器",
+          "meaning": "请求准入、前缀命中预测与 TTFT/TPOT 目标拆解",
+          "adaptation": "按你的论文方法替换「全局控制面与 SLO 路由调度器」内的模块名称与算子标签。"
+        },
+        {
+          "id": "prefill",
+          "name": "计算密集型 Prefill GPU 实例池",
+          "meaning": "长上下文 Chunked Prefill 并行计算与 KV 生成",
+          "adaptation": "按你的论文方法替换「计算密集型 Prefill GPU 实例池」内的模块名称与算子标签。"
+        },
+        {
+          "id": "rdma",
+          "name": "高速零拷贝 KV 迁移通道",
+          "meaning": "NVLink / RDMA GPUDirect 层间异步流水传输",
+          "adaptation": "按你的论文方法替换「高速零拷贝 KV 迁移通道」内的模块名称与算子标签。"
+        },
+        {
+          "id": "decode",
+          "name": "带宽密集型 Decode GPU 实例池",
+          "meaning": "Continuous Batching、投机解码与流式 Token 输出",
+          "adaptation": "按你的论文方法替换「带宽密集型 Decode GPU 实例池」内的模块名称与算子标签。"
+        },
+        {
+          "id": "memory",
+          "name": "三级分层显存与持久化缓存体系",
+          "meaning": "HBM3E -> Host DRAM -> NVMe SSD 异步换入换出",
+          "adaptation": "按你的论文方法替换「三级分层显存与持久化缓存体系」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-004",
+    "id": "flagship.humanoid-locomanipulation",
+    "title": "人形机器人多频率分层全身运动与操作控制架构",
+    "domain": "具身智能",
+    "family": "hierarchical-control",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-004/preview.png",
+    "directory": "architecture/flagship/pa-004",
+    "tags": [
+      "flagship",
+      "具身智能",
+      "CoRL",
+      "RSS",
+      "humanoid",
+      "WBC",
+      "RL",
+      "hierarchical"
+    ],
+    "links": {
+      "SVG": "flagship/pa-004/diagram.svg",
+      "使用说明": "flagship/pa-004/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-004/guide.json",
+      "结构配置": "flagship/pa-004/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.humanoid-locomanipulation",
+      "display_code": "PA-004",
+      "title": "人形机器人多频率分层全身运动与操作控制架构",
+      "summary": "CoRL / RSS 人形具身控制三层时标分层图：左侧 2 Hz / 50 Hz / 1 kHz 频率纵轴、三层渐进控制堆叠与右侧 29-DoF 人形关节运动学本体形成闭环。",
+      "suitable_for": [
+        "适用于「具身智能」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "人形机器人运控标题栏：多频率分层全身运动操作闭环",
+        "多时间尺度频率纵轴：2 Hz 语义层 -> 50 Hz 策略层 -> 1 kHz 伺服层",
+        "高层语义任务与接触序列规划：VLM 目标拆解、足端/手部接触计划与导航路点",
+        "中层全身强化学习运动策略：非对称 Actor-Critic、历史本体编码与域随机化",
+        "底层全身动力学力矩控制与状态估计：QP 力矩求解、摩擦锥约束与高速融合估计器"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "人形机器人运控标题栏",
+          "meaning": "多频率分层全身运动操作闭环",
+          "adaptation": "按你的论文方法替换「人形机器人运控标题栏」内的模块名称与算子标签。"
+        },
+        {
+          "id": "timescale",
+          "name": "多时间尺度频率纵轴",
+          "meaning": "2 Hz 语义层 -> 50 Hz 策略层 -> 1 kHz 伺服层",
+          "adaptation": "按你的论文方法替换「多时间尺度频率纵轴」内的模块名称与算子标签。"
+        },
+        {
+          "id": "high_level",
+          "name": "高层语义任务与接触序列规划",
+          "meaning": "VLM 目标拆解、足端/手部接触计划与导航路点",
+          "adaptation": "按你的论文方法替换「高层语义任务与接触序列规划」内的模块名称与算子标签。"
+        },
+        {
+          "id": "mid_level",
+          "name": "中层全身强化学习运动策略",
+          "meaning": "非对称 Actor-Critic、历史本体编码与域随机化",
+          "adaptation": "按你的论文方法替换「中层全身强化学习运动策略」内的模块名称与算子标签。"
+        },
+        {
+          "id": "low_level",
+          "name": "底层全身动力学力矩控制与状态估计",
+          "meaning": "QP 力矩求解、摩擦锥约束与高速融合估计器",
+          "adaptation": "按你的论文方法替换「底层全身动力学力矩控制与状态估计」内的模块名称与算子标签。"
+        },
+        {
+          "id": "plant",
+          "name": "人形机器人物理本体与闭环感知",
+          "meaning": "29自由度关节本体、足底力与视觉反馈",
+          "adaptation": "按你的论文方法替换「人形机器人物理本体与闭环感知」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-005",
+    "id": "flagship.control-mpc-cbf",
+    "title": "安全关键模型预测控制与控制障碍函数滤波（MPC + CBF-QP）",
+    "domain": "自动控制原理",
+    "family": "control-loop",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-005/preview.png",
+    "directory": "architecture/flagship/pa-005",
+    "tags": [
+      "flagship",
+      "自动控制原理",
+      "Automatica",
+      "IEEE-TCST",
+      "MPC",
+      "CBF",
+      "safety-critical"
+    ],
+    "links": {
+      "SVG": "flagship/pa-005/diagram.svg",
+      "使用说明": "flagship/pa-005/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-005/guide.json",
+      "结构配置": "flagship/pa-005/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.control-mpc-cbf",
+      "display_code": "PA-005",
+      "title": "安全关键模型预测控制与控制障碍函数滤波（MPC + CBF-QP）",
+      "summary": "Automatica / IEEE TCST 安全关键控制顶刊范式：滚动时域 NMPC 与最小侵入式 CBF-QP 安全滤波嵌套，右上角内嵌相平面安全不变集 C 几何偏转示意图。",
+      "suitable_for": [
+        "适用于「自动控制原理」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "安全关键控制标题栏：非线性 MPC 与控制障碍函数安全滤波器",
+        "参考轨迹与非线性状态观测：期望轨迹生成与约束集在线更新",
+        "双层滚动优化与 CBF-QP 安全滤波：标称 NMPC 规划与最小侵入式控制障碍投影",
+        "安全不变集相平面与非线性被控对象：相平面轨迹偏转几何示意与物理闭环",
+        "主干安全控制流与状态反馈闭环：参考输入、障碍函数注入、安全控制输出与状态闭环"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "安全关键控制标题栏",
+          "meaning": "非线性 MPC 与控制障碍函数安全滤波器",
+          "adaptation": "按你的论文方法替换「安全关键控制标题栏」内的模块名称与算子标签。"
+        },
+        {
+          "id": "ref_est",
+          "name": "参考轨迹与非线性状态观测",
+          "meaning": "期望轨迹生成与约束集在线更新",
+          "adaptation": "按你的论文方法替换「参考轨迹与非线性状态观测」内的模块名称与算子标签。"
+        },
+        {
+          "id": "mpc_cbf",
+          "name": "双层滚动优化与 CBF-QP 安全滤波",
+          "meaning": "标称 NMPC 规划与最小侵入式控制障碍投影",
+          "adaptation": "按你的论文方法替换「双层滚动优化与 CBF-QP 安全滤波」内的模块名称与算子标签。"
+        },
+        {
+          "id": "plant_phase",
+          "name": "安全不变集相平面与非线性被控对象",
+          "meaning": "相平面轨迹偏转几何示意与物理闭环",
+          "adaptation": "按你的论文方法替换「安全不变集相平面与非线性被控对象」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "主干安全控制流与状态反馈闭环",
+          "meaning": "参考输入、障碍函数注入、安全控制输出与状态闭环",
+          "adaptation": "按你的论文方法替换「主干安全控制流与状态反馈闭环」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-006",
+    "id": "flagship.llm-agent-orchestration",
+    "title": "自主多智能体编排、工具沙箱与分层反思记忆架构",
+    "domain": "计算机",
+    "family": "hierarchical-control",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-006/preview.png",
+    "directory": "architecture/flagship/pa-006",
+    "tags": [
+      "flagship",
+      "计算机",
+      "ICLR",
+      "LLM-Agent",
+      "multi-agent",
+      "memory"
+    ],
+    "links": {
+      "SVG": "flagship/pa-006/diagram.svg",
+      "使用说明": "flagship/pa-006/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-006/guide.json",
+      "结构配置": "flagship/pa-006/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.llm-agent-orchestration",
+      "display_code": "PA-006",
+      "title": "自主多智能体编排、工具沙箱与分层反思记忆架构",
+      "summary": "AI 顶会星海靛蓝风格 Multi-Agent 总览：DAG 任务规划、四类并行工具沙箱、校验菱形门禁、无重叠顶部反思重规划回路与底部三层共享记忆总线。",
+      "suitable_for": [
+        "适用于「计算机」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "多智能体编排标题栏：星海靛蓝风格自主 Agent 系统总览",
+        "顶层规划与任务分解器：意图解析、子任务 DAG 规划与路由派发",
+        "并行专家智能体与沙箱池：代码执行、文献检索、视觉审校与定理验证",
+        "反思校验与最终交付门禁：结果聚合、一致性审校与反馈回流",
+        "底部三层共享记忆总线：工作记忆、情景轨迹与长期语义知识库"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "多智能体编排标题栏",
+          "meaning": "星海靛蓝风格自主 Agent 系统总览",
+          "adaptation": "按你的论文方法替换「多智能体编排标题栏」内的模块名称与算子标签。"
+        },
+        {
+          "id": "planner",
+          "name": "顶层规划与任务分解器",
+          "meaning": "意图解析、子任务 DAG 规划与路由派发",
+          "adaptation": "按你的论文方法替换「顶层规划与任务分解器」内的模块名称与算子标签。"
+        },
+        {
+          "id": "workers",
+          "name": "并行专家智能体与沙箱池",
+          "meaning": "代码执行、文献检索、视觉审校与定理验证",
+          "adaptation": "按你的论文方法替换「并行专家智能体与沙箱池」内的模块名称与算子标签。"
+        },
+        {
+          "id": "critic",
+          "name": "反思校验与最终交付门禁",
+          "meaning": "结果聚合、一致性审校与反馈回流",
+          "adaptation": "按你的论文方法替换「反思校验与最终交付门禁」内的模块名称与算子标签。"
+        },
+        {
+          "id": "memory",
+          "name": "底部三层共享记忆总线",
+          "meaning": "工作记忆、情景轨迹与长期语义知识库",
+          "adaptation": "按你的论文方法替换「底部三层共享记忆总线」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "主干调度与反思回环",
+          "meaning": "规划分发、结果汇总与未过门禁回流",
+          "adaptation": "按你的论文方法替换「主干调度与反思回环」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-007",
+    "id": "flagship.bimanual-visuotactile",
+    "title": "双臂视触觉融合与灵巧手跨臂协同操作架构",
+    "domain": "具身智能",
+    "family": "parallel-fusion",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-007/preview.png",
+    "directory": "architecture/flagship/pa-007",
+    "tags": [
+      "flagship",
+      "具身智能",
+      "ICRA",
+      "T-RO",
+      "bimanual",
+      "tactile",
+      "dexterous"
+    ],
+    "links": {
+      "SVG": "flagship/pa-007/diagram.svg",
+      "使用说明": "flagship/pa-007/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-007/guide.json",
+      "结构配置": "flagship/pa-007/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.bimanual-visuotactile",
+      "display_code": "PA-007",
+      "title": "双臂视触觉融合与灵巧手跨臂协同操作架构",
+      "summary": "ICRA / T-RO 具身灵巧操作对称双流构图：内嵌 GelSight 微距触觉压力阵列、双臂对称跨臂注意力核心、38-DoF 协同扩散策略与柔顺变阻抗力控执行。",
+      "suitable_for": [
+        "适用于「具身智能」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "双臂视触觉灵巧操作标题：对称双臂融合与接触力阻抗控制架构",
+        "双臂多模态视觉与触觉感知：双目腕部 RGB + GelSight 触觉压力阵列 + 6轴力矩",
+        "对称双臂跨模态与跨臂协同融合：视触觉对齐、相对位姿约束与双向交叉注意力",
+        "双手协同扩散策略与柔顺阻抗执行：24自由度协同动作生成与力位混合控制",
+        "主干数据连线：左右臂感知进入编码器并输出至双臂策略"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "双臂视触觉灵巧操作标题",
+          "meaning": "对称双臂融合与接触力阻抗控制架构",
+          "adaptation": "按你的论文方法替换「双臂视触觉灵巧操作标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "sensors",
+          "name": "双臂多模态视觉与触觉感知",
+          "meaning": "双目腕部 RGB + GelSight 触觉压力阵列 + 6轴力矩",
+          "adaptation": "按你的论文方法替换「双臂多模态视觉与触觉感知」内的模块名称与算子标签。"
+        },
+        {
+          "id": "fusion",
+          "name": "对称双臂跨模态与跨臂协同融合",
+          "meaning": "视触觉对齐、相对位姿约束与双向交叉注意力",
+          "adaptation": "按你的论文方法替换「对称双臂跨模态与跨臂协同融合」内的模块名称与算子标签。"
+        },
+        {
+          "id": "execution",
+          "name": "双手协同扩散策略与柔顺阻抗执行",
+          "meaning": "24自由度协同动作生成与力位混合控制",
+          "adaptation": "按你的论文方法替换「双手协同扩散策略与柔顺阻抗执行」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "主干数据连线",
+          "meaning": "左右臂感知进入编码器并输出至双臂策略",
+          "adaptation": "按你的论文方法替换「主干数据连线」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-008",
+    "id": "flagship.prism-physics-fusion",
+    "title": "物理机理重构、积分传输算子与质量门控工业软测量总览",
+    "domain": "自动控制原理",
+    "family": "composite",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-008/preview.png",
+    "directory": "architecture/flagship/pa-008",
+    "tags": [
+      "flagship",
+      "自动控制原理",
+      "Nature",
+      "IEEE-TII",
+      "PRISM",
+      "process-control",
+      "soft-sensing"
+    ],
+    "links": {
+      "SVG": "flagship/pa-008/diagram.svg",
+      "使用说明": "flagship/pa-008/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-008/guide.json",
+      "结构配置": "flagship/pa-008/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.prism-physics-fusion",
+      "display_code": "PA-008",
+      "title": "物理机理重构、积分传输算子与质量门控工业软测量总览",
+      "summary": "过程控制与 Nature 工程顶刊风格四区总览图：工业多源传感输入、双阶段物理机理与积分守恒解耦、质量门控跨单元融合与底部四格等宽验证协议。",
+      "suitable_for": [
+        "适用于「自动控制原理」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "框架标题与副标题：PRISM 工业过程控制与物理机理软测量总览",
+        "物理过程与三路传感输入：左列工业过程采集与传感退化标识",
+        "阶段一：截尾谱分解重构：中上栏抗饱和掩码与双模式分解",
+        "阶段二：守恒积分传输算子：中下栏无钟偏进度坐标传输核",
+        "阶段三：质量门控跨单元融合：右中栏光学残差、质量门控与非负单形堆叠"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "框架标题与副标题",
+          "meaning": "PRISM 工业过程控制与物理机理软测量总览",
+          "adaptation": "按你的论文方法替换「框架标题与副标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "process",
+          "name": "物理过程与三路传感输入",
+          "meaning": "左列工业过程采集与传感退化标识",
+          "adaptation": "按你的论文方法替换「物理过程与三路传感输入」内的模块名称与算子标签。"
+        },
+        {
+          "id": "stage1",
+          "name": "阶段一：截尾谱分解重构",
+          "meaning": "中上栏抗饱和掩码与双模式分解",
+          "adaptation": "按你的论文方法替换「阶段一：截尾谱分解重构」内的模块名称与算子标签。"
+        },
+        {
+          "id": "stage2",
+          "name": "阶段二：守恒积分传输算子",
+          "meaning": "中下栏无钟偏进度坐标传输核",
+          "adaptation": "按你的论文方法替换「阶段二：守恒积分传输算子」内的模块名称与算子标签。"
+        },
+        {
+          "id": "stage3",
+          "name": "阶段三：质量门控跨单元融合",
+          "meaning": "右中栏光学残差、质量门控与非负单形堆叠",
+          "adaptation": "按你的论文方法替换「阶段三：质量门控跨单元融合」内的模块名称与算子标签。"
+        },
+        {
+          "id": "subpanels",
+          "name": "右栏机理详解子图 (b)(c)",
+          "meaning": "可辨识性路由与变流传输机理卡片",
+          "adaptation": "按你的论文方法替换「右栏机理详解子图 (b)(c)」内的模块名称与算子标签。"
+        },
+        {
+          "id": "protocol",
+          "name": "底部四格验证协议栏",
+          "meaning": "观测物理、在线因果、跨单元泛化与证伪实验",
+          "adaptation": "按你的论文方法替换「底部四格验证协议栏」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "跨栏连接箭头",
+          "meaning": "各阶段信号与融合连线",
+          "adaptation": "按你的论文方法替换「跨栏连接箭头」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-009",
+    "id": "flagship.aegis-tri-axiom",
+    "title": "三公理快慢双系统在线安全自适应与统计认证架构",
+    "domain": "计算机",
+    "family": "control-loop",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-009/preview.png",
+    "directory": "architecture/flagship/pa-009",
+    "tags": [
+      "flagship",
+      "计算机",
+      "ICML",
+      "NeurIPS",
+      "safe-AI",
+      "online-adaptation",
+      "minimalist"
+    ],
+    "links": {
+      "SVG": "flagship/pa-009/diagram.svg",
+      "使用说明": "flagship/pa-009/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-009/guide.json",
+      "结构配置": "flagship/pa-009/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.aegis-tri-axiom",
+      "display_code": "PA-009",
+      "title": "三公理快慢双系统在线安全自适应与统计认证架构",
+      "summary": "ICML / NeurIPS 瑞士极简三栏理论流程范式：用深蓝/苍绿/暖赭三色清晰区隔状态隔离、快速安全门控与慢速序贯统计认证，无冗余装饰、双栏缩印依然锋利可读。",
+      "suitable_for": [
+        "适用于「计算机」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "三公理泳道抬头：瑞士极简蓝/青/赭三阶段抬头",
+        "公理一：状态隔离层：活跃模型、安全锚点与源模型严格隔离",
+        "公理二：快速安全动作：实时坍塌探针、路由决策与接管隔离",
+        "公理三：慢速统计认证：稀疏标签查询、延迟增益检验与晋升否决",
+        "阶段传递与状态回流闭环：横向递进、纵向流转与底部状态回流反馈"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "title",
+          "name": "三公理泳道抬头",
+          "meaning": "瑞士极简蓝/青/赭三阶段抬头",
+          "adaptation": "按你的论文方法替换「三公理泳道抬头」内的模块名称与算子标签。"
+        },
+        {
+          "id": "lane1",
+          "name": "公理一：状态隔离层",
+          "meaning": "活跃模型、安全锚点与源模型严格隔离",
+          "adaptation": "按你的论文方法替换「公理一：状态隔离层」内的模块名称与算子标签。"
+        },
+        {
+          "id": "lane2",
+          "name": "公理二：快速安全动作",
+          "meaning": "实时坍塌探针、路由决策与接管隔离",
+          "adaptation": "按你的论文方法替换「公理二：快速安全动作」内的模块名称与算子标签。"
+        },
+        {
+          "id": "lane3",
+          "name": "公理三：慢速统计认证",
+          "meaning": "稀疏标签查询、延迟增益检验与晋升否决",
+          "adaptation": "按你的论文方法替换「公理三：慢速统计认证」内的模块名称与算子标签。"
+        },
+        {
+          "id": "flow",
+          "name": "阶段传递与状态回流闭环",
+          "meaning": "横向递进、纵向流转与底部状态回流反馈",
+          "adaptation": "按你的论文方法替换「阶段传递与状态回流闭环」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-010",
+    "id": "flagship.embodied-vln-scene-graph",
+    "title": "开放词汇具身导航与动态 3D 语义场景图（VLN）架构",
+    "domain": "具身智能",
+    "family": "composite",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-010/preview.png",
+    "directory": "architecture/flagship/pa-010",
+    "tags": [
+      "flagship",
+      "具身智能",
+      "CVPR",
+      "ECCV",
+      "VLN",
+      "3D-Scene-Graph",
+      "SLAM"
+    ],
+    "links": {
+      "SVG": "flagship/pa-010/diagram.svg",
+      "使用说明": "flagship/pa-010/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-010/guide.json",
+      "结构配置": "flagship/pa-010/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.embodied-vln-scene-graph",
+      "display_code": "PA-010",
+      "title": "开放词汇具身导航与动态 3D 语义场景图（VLN）架构",
+      "summary": "CVPR / ECCV 具身导航旗舰架构：左侧手绘 Room-Zone-Object 三层动态 3D 语义场景拓扑图、中部 VLM 开放词汇前沿价值评分、右侧全局拓扑+局部 NMPC 避障闭环。",
+      "suitable_for": [
+        "适用于「具身智能」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "具身导航与3D场景图标题：开放词汇目标导航与分层语义拓扑",
+        "分层动态 3D 语义场景图：房间 -> 家具 -> 可交互物体三层有向拓扑构建",
+        "开放词汇语义检索与前沿探索评分：结合语言目标与拓扑图评分最佳探索前沿",
+        "全局拓扑规划与局部避障控制：拓扑最短路 -> NMPC 避障轨迹 -> 移动底盘闭环",
+        "主干探索流与主动感知回环：场景图供给 VLM 推理、前沿驱动导航并回传新观测"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "具身导航与3D场景图标题",
+          "meaning": "开放词汇目标导航与分层语义拓扑",
+          "adaptation": "按你的论文方法替换「具身导航与3D场景图标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "scene_graph",
+          "name": "分层动态 3D 语义场景图",
+          "meaning": "房间 -> 家具 -> 可交互物体三层有向拓扑构建",
+          "adaptation": "按你的论文方法替换「分层动态 3D 语义场景图」内的模块名称与算子标签。"
+        },
+        {
+          "id": "reasoning",
+          "name": "开放词汇语义检索与前沿探索评分",
+          "meaning": "结合语言目标与拓扑图评分最佳探索前沿",
+          "adaptation": "按你的论文方法替换「开放词汇语义检索与前沿探索评分」内的模块名称与算子标签。"
+        },
+        {
+          "id": "nav_ctrl",
+          "name": "全局拓扑规划与局部避障控制",
+          "meaning": "拓扑最短路 -> NMPC 避障轨迹 -> 移动底盘闭环",
+          "adaptation": "按你的论文方法替换「全局拓扑规划与局部避障控制」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "主干探索流与主动感知回环",
+          "meaning": "场景图供给 VLM 推理、前沿驱动导航并回传新观测",
+          "adaptation": "按你的论文方法替换「主干探索流与主动感知回环」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-011",
+    "id": "flagship.control-event-triggered-smc",
+    "title": "事件触发自适应滑模与网络化控制系统（NCS / ETM）架构",
+    "domain": "自动控制原理",
+    "family": "control-loop",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-011/preview.png",
+    "directory": "architecture/flagship/pa-011",
+    "tags": [
+      "flagship",
+      "自动控制原理",
+      "Automatica",
+      "IEEE-TCNS",
+      "SMC",
+      "event-triggered",
+      "Lyapunov"
+    ],
+    "links": {
+      "SVG": "flagship/pa-011/diagram.svg",
+      "使用说明": "flagship/pa-011/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-011/guide.json",
+      "结构配置": "flagship/pa-011/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.control-event-triggered-smc",
+      "display_code": "PA-011",
+      "title": "事件触发自适应滑模与网络化控制系统（NCS / ETM）架构",
+      "summary": "Automatica / IEEE TCNS 网络化控制经典架构：自适应抗抖振滑模律、无线时延信道与 ZOH、内嵌离散脉冲波形的事件触发判别门（节省 68% 带宽）及 Lyapunov 稳定性证明卡片。",
+      "suitable_for": [
+        "适用于「自动控制原理」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "事件触发滑模网络化控制标题：通信带宽约束与滑模抖振抑制闭环",
+        "自适应滑模控制器与抖振抑制：滑模面设计、自适应切换增益与边界层平滑律",
+        "受限工业无线通信网络信道：随机时延 tau_k、丢包补偿与零阶保持器 ZOH",
+        "被控非线性物理对象与传感器：外部扰动输入、状态采集与输出响应",
+        "事件触发判别机制（ETM）与 Lyapunov 稳定性：仅误差越限时发包，大幅节省通信带宽且排除 Zeno 现象"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "事件触发滑模网络化控制标题",
+          "meaning": "通信带宽约束与滑模抖振抑制闭环",
+          "adaptation": "按你的论文方法替换「事件触发滑模网络化控制标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "smc",
+          "name": "自适应滑模控制器与抖振抑制",
+          "meaning": "滑模面设计、自适应切换增益与边界层平滑律",
+          "adaptation": "按你的论文方法替换「自适应滑模控制器与抖振抑制」内的模块名称与算子标签。"
+        },
+        {
+          "id": "network",
+          "name": "受限工业无线通信网络信道",
+          "meaning": "随机时延 tau_k、丢包补偿与零阶保持器 ZOH",
+          "adaptation": "按你的论文方法替换「受限工业无线通信网络信道」内的模块名称与算子标签。"
+        },
+        {
+          "id": "plant",
+          "name": "被控非线性物理对象与传感器",
+          "meaning": "外部扰动输入、状态采集与输出响应",
+          "adaptation": "按你的论文方法替换「被控非线性物理对象与传感器」内的模块名称与算子标签。"
+        },
+        {
+          "id": "etm",
+          "name": "事件触发判别机制（ETM）与 Lyapunov 稳定性",
+          "meaning": "仅误差越限时发包，大幅节省通信带宽且排除 Zeno 现象",
+          "adaptation": "按你的论文方法替换「事件触发判别机制（ETM）与 Lyapunov 稳定性」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "事件触发反馈回环",
+          "meaning": "传感采样进 ETM，触发后经信道送至滑模控制器",
+          "adaptation": "按你的论文方法替换「事件触发反馈回环」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-012",
+    "id": "flagship.dit-rectified-flow",
+    "title": "多条件 DiT 扩散变换器与流匹配生成框架",
+    "domain": "计算机",
+    "family": "parallel-fusion",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-012/preview.png",
+    "directory": "architecture/flagship/pa-012",
+    "tags": [
+      "flagship",
+      "计算机",
+      "NeurIPS",
+      "CVPR",
+      "DiT",
+      "diffusion",
+      "flow-matching"
+    ],
+    "links": {
+      "SVG": "flagship/pa-012/diagram.svg",
+      "使用说明": "flagship/pa-012/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-012/guide.json",
+      "结构配置": "flagship/pa-012/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.dit-rectified-flow",
+      "display_code": "PA-012",
+      "title": "多条件 DiT 扩散变换器与流匹配生成框架",
+      "summary": "计算机视觉与生成式 AI 顶会标准架构图：多条件输入编码、AdaLN-Zero 与双流注意力剖面、Rectified Flow 直线轨线 ODE 采样与 VAE 解码。",
+      "suitable_for": [
+        "适用于「计算机」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "生成式模型标题栏：DiT 扩散与流匹配条件生成架构",
+        "多条件编码与噪声潜变量：文本、空间控制图与时间步嵌入",
+        "DiT 核心去噪主干放大剖面：N 层 AdaLN-Zero 与双流跨注意力块",
+        "流匹配 ODE 采样与 VAE 解码：直线轨线高速采样与高清图像重建",
+        "主干连接箭头：条件编码接入主干并流向采样解码"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "生成式模型标题栏",
+          "meaning": "DiT 扩散与流匹配条件生成架构",
+          "adaptation": "按你的论文方法替换「生成式模型标题栏」内的模块名称与算子标签。"
+        },
+        {
+          "id": "cond",
+          "name": "多条件编码与噪声潜变量",
+          "meaning": "文本、空间控制图与时间步嵌入",
+          "adaptation": "按你的论文方法替换「多条件编码与噪声潜变量」内的模块名称与算子标签。"
+        },
+        {
+          "id": "dit",
+          "name": "DiT 核心去噪主干放大剖面",
+          "meaning": "N 层 AdaLN-Zero 与双流跨注意力块",
+          "adaptation": "按你的论文方法替换「DiT 核心去噪主干放大剖面」内的模块名称与算子标签。"
+        },
+        {
+          "id": "sampler",
+          "name": "流匹配 ODE 采样与 VAE 解码",
+          "meaning": "直线轨线高速采样与高清图像重建",
+          "adaptation": "按你的论文方法替换「流匹配 ODE 采样与 VAE 解码」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "主干连接箭头",
+          "meaning": "条件编码接入主干并流向采样解码",
+          "adaptation": "按你的论文方法替换「主干连接箭头」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-013",
+    "id": "flagship.real-to-sim-to-real",
+    "title": "Real-to-Sim-to-Real 数字孪生与并行仿真策略迁移双环架构",
+    "domain": "具身智能",
+    "family": "offline-online",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-013/preview.png",
+    "directory": "architecture/flagship/pa-013",
+    "tags": [
+      "flagship",
+      "具身智能",
+      "ICLR",
+      "RSS",
+      "Sim2Real",
+      "3DGS",
+      "digital-twin"
+    ],
+    "links": {
+      "SVG": "flagship/pa-013/diagram.svg",
+      "使用说明": "flagship/pa-013/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-013/guide.json",
+      "结构配置": "flagship/pa-013/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.real-to-sim-to-real",
+      "display_code": "PA-013",
+      "title": "Real-to-Sim-to-Real 数字孪生与并行仿真策略迁移双环架构",
+      "summary": "具身智能 Real2Sim2Real 双域双环架构：左侧真机采集与部署、中部上下双向桥接（3DGS+系统辨识 vs 域随机化+策略蒸馏）、右侧 GPU 4096 并行仿真集群形成持续自进化闭环。",
+      "suitable_for": [
+        "适用于「具身智能」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "实虚闭环数字孪生标题：Real-to-Sim-to-Real 双向跨域具身进化架构",
+        "物理真实世界域：少量真机遥操采集、力觉标定与策略真机部署",
+        "双向实虚跨域对齐桥接：上行 Real-to-Sim 物理辨识；下行 Sim-to-Real 策略蒸馏",
+        "GPU 并行仿真数字孪生集群：Isaac / MuJoCo 4096 环境并行探索与课程强化学习",
+        "实虚双向迭代箭头：上桥 Real -> Sim 校准与下桥 Sim -> Real 部署"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "实虚闭环数字孪生标题",
+          "meaning": "Real-to-Sim-to-Real 双向跨域具身进化架构",
+          "adaptation": "按你的论文方法替换「实虚闭环数字孪生标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "real_world",
+          "name": "物理真实世界域",
+          "meaning": "少量真机遥操采集、力觉标定与策略真机部署",
+          "adaptation": "按你的论文方法替换「物理真实世界域」内的模块名称与算子标签。"
+        },
+        {
+          "id": "bridge",
+          "name": "双向实虚跨域对齐桥接",
+          "meaning": "上行 Real-to-Sim 物理辨识；下行 Sim-to-Real 策略蒸馏",
+          "adaptation": "按你的论文方法替换「双向实虚跨域对齐桥接」内的模块名称与算子标签。"
+        },
+        {
+          "id": "sim_world",
+          "name": "GPU 并行仿真数字孪生集群",
+          "meaning": "Isaac / MuJoCo 4096 环境并行探索与课程强化学习",
+          "adaptation": "按你的论文方法替换「GPU 并行仿真数字孪生集群」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "实虚双向迭代箭头",
+          "meaning": "上桥 Real -> Sim 校准与下桥 Sim -> Real 部署",
+          "adaptation": "按你的论文方法替换「实虚双向迭代箭头」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-014",
+    "id": "flagship.ai4science-fno",
+    "title": "分布参数 PDE 系统傅里叶神经算子（FNO）与物理守恒控制架构",
+    "domain": "自动控制原理",
+    "family": "parallel-fusion",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-014/preview.png",
+    "directory": "architecture/flagship/pa-014",
+    "tags": [
+      "flagship",
+      "自动控制原理",
+      "Nature-Comp-Sci",
+      "FNO",
+      "PDE",
+      "physics-loss"
+    ],
+    "links": {
+      "SVG": "flagship/pa-014/diagram.svg",
+      "使用说明": "flagship/pa-014/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-014/guide.json",
+      "结构配置": "flagship/pa-014/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.ai4science-fno",
+      "display_code": "PA-014",
+      "title": "分布参数 PDE 系统傅里叶神经算子（FNO）与物理守恒控制架构",
+      "summary": "Nature Computational Science 风格分布参数控制与神经算子图：清晰呈现 FFT 频域线性滤波与空间残差并联分支、零样本超分代理模型及自动微分 PDE 守恒反馈回路。",
+      "suitable_for": [
+        "适用于「自动控制原理」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "PDE 神经算子控制标题：分布参数系统傅里叶神经算子与物理守恒约束",
+        "偏微分方程初边值与控制输入：网格坐标、初始场、边界控制律",
+        "傅里叶神经算子层（频域+空间并联）：FFT 频域滤波、低频截断与局部残差并联",
+        "物理守恒损失与多尺度控制预测：投影输出场与自动微分 PDE 残差监督",
+        "主干前向与梯度反向传播：输入提升、输出投影与守恒损失反馈"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "PDE 神经算子控制标题",
+          "meaning": "分布参数系统傅里叶神经算子与物理守恒约束",
+          "adaptation": "按你的论文方法替换「PDE 神经算子控制标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "input",
+          "name": "偏微分方程初边值与控制输入",
+          "meaning": "网格坐标、初始场、边界控制律",
+          "adaptation": "按你的论文方法替换「偏微分方程初边值与控制输入」内的模块名称与算子标签。"
+        },
+        {
+          "id": "fno",
+          "name": "傅里叶神经算子层（频域+空间并联）",
+          "meaning": "FFT 频域滤波、低频截断与局部残差并联",
+          "adaptation": "按你的论文方法替换「傅里叶神经算子层（频域+空间并联）」内的模块名称与算子标签。"
+        },
+        {
+          "id": "physics",
+          "name": "物理守恒损失与多尺度控制预测",
+          "meaning": "投影输出场与自动微分 PDE 残差监督",
+          "adaptation": "按你的论文方法替换「物理守恒损失与多尺度控制预测」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "主干前向与梯度反向传播",
+          "meaning": "输入提升、输出投影与守恒损失反馈",
+          "adaptation": "按你的论文方法替换「主干前向与梯度反向传播」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-015",
+    "id": "flagship.federated-edge-topology",
+    "title": "隐私保护联邦学习与异构云边协同星型拓扑架构",
+    "domain": "计算机",
+    "family": "hub-spoke",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-015/preview.png",
+    "directory": "architecture/flagship/pa-015",
+    "tags": [
+      "flagship",
+      "计算机",
+      "IEEE",
+      "federated-learning",
+      "edge-computing",
+      "hub-spoke"
+    ],
+    "links": {
+      "SVG": "flagship/pa-015/diagram.svg",
+      "使用说明": "flagship/pa-015/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-015/guide.json",
+      "结构配置": "flagship/pa-015/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.federated-edge-topology",
+      "display_code": "PA-015",
+      "title": "隐私保护联邦学习与异构云边协同星型拓扑架构",
+      "summary": "IEEE 计算机网络与联邦学习中心辐射拓扑：顶部云端安全聚合与差分隐私账本、上下行加密压缩双通道、底部四类异构边缘节点无遮挡星型协同架构。",
+      "suitable_for": [
+        "适用于「计算机」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "联邦边缘协同标题：IEEE 通信与隐私计算中心辐射拓扑",
+        "中心云端聚合与隐私审计：安全聚合器、差分隐私预算跟踪与全局调度",
+        "四类异构边缘节点集群：数据中心、智能工厂、网联车队与移动终端",
+        "上下行加密通信通道：压缩梯度加密上传与全局个性化参数下发"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "联邦边缘协同标题",
+          "meaning": "IEEE 通信与隐私计算中心辐射拓扑",
+          "adaptation": "按你的论文方法替换「联邦边缘协同标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "cloud",
+          "name": "中心云端聚合与隐私审计",
+          "meaning": "安全聚合器、差分隐私预算跟踪与全局调度",
+          "adaptation": "按你的论文方法替换「中心云端聚合与隐私审计」内的模块名称与算子标签。"
+        },
+        {
+          "id": "clients",
+          "name": "四类异构边缘节点集群",
+          "meaning": "数据中心、智能工厂、网联车队与移动终端",
+          "adaptation": "按你的论文方法替换「四类异构边缘节点集群」内的模块名称与算子标签。"
+        },
+        {
+          "id": "comm",
+          "name": "上下行加密通信通道",
+          "meaning": "压缩梯度加密上传与全局个性化参数下发",
+          "adaptation": "按你的论文方法替换「上下行加密通信通道」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PA-016",
+    "id": "flagship.graphrag-verified-engine",
+    "title": "GraphRAG 混合知识图谱检索与引用审计生成引擎",
+    "domain": "计算机",
+    "family": "offline-online",
+    "kind": "vector",
+    "flagship": true,
+    "preview": "flagship/pa-016/preview.png",
+    "directory": "architecture/flagship/pa-016",
+    "tags": [
+      "flagship",
+      "计算机",
+      "ACL",
+      "EMNLP",
+      "GraphRAG",
+      "RAG",
+      "citation-audit"
+    ],
+    "links": {
+      "SVG": "flagship/pa-016/diagram.svg",
+      "使用说明": "flagship/pa-016/TEMPLATE.md",
+      "说明 JSON": "flagship/pa-016/guide.json",
+      "结构配置": "flagship/pa-016/structure.json"
+    },
+    "guide": {
+      "asset_id": "flagship.graphrag-verified-engine",
+      "display_code": "PA-016",
+      "title": "GraphRAG 混合知识图谱检索与引用审计生成引擎",
+      "summary": "ACL / EMNLP 计算机 NLP 顶会松影森绿架构：离线知识图谱+稠密索引、在线双路多跳混合检索与精排、证据绑定生成与逐句 NLI 幻觉审计回路。",
+      "suitable_for": [
+        "适用于「计算机」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+        "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+      ],
+      "not_suitable_for": [
+        "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+      ],
+      "reading_order": [
+        "GraphRAG 系统标题：ACL / EMNLP 松影森绿检索增强验证架构",
+        "离线知识图谱与稠密索引：文档分块、实体关系抽取与双索引构建",
+        "在线双路混合检索与重排：查询改写、子图扩展与交叉编码精排",
+        "证据绑定生成与幻觉审计器：逐句引用绑定、支持度检验与低幻觉交付",
+        "离线到在线与审计回环：索引供给、上下文送入生成与幻觉重检索回路"
+      ],
+      "design": {
+        "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+        "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+        "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+      },
+      "adaptation": [
+        "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+        "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+        "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+      ],
+      "checks": [
+        "核对所有英文标签不含禁用破折号（-- / — / –）",
+        "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+        "开启绿色盲与灰度预览确认模块层次依然可区分"
+      ],
+      "parts": [
+        {
+          "id": "header",
+          "name": "GraphRAG 系统标题",
+          "meaning": "ACL / EMNLP 松影森绿检索增强验证架构",
+          "adaptation": "按你的论文方法替换「GraphRAG 系统标题」内的模块名称与算子标签。"
+        },
+        {
+          "id": "indexing",
+          "name": "离线知识图谱与稠密索引",
+          "meaning": "文档分块、实体关系抽取与双索引构建",
+          "adaptation": "按你的论文方法替换「离线知识图谱与稠密索引」内的模块名称与算子标签。"
+        },
+        {
+          "id": "retrieval",
+          "name": "在线双路混合检索与重排",
+          "meaning": "查询改写、子图扩展与交叉编码精排",
+          "adaptation": "按你的论文方法替换「在线双路混合检索与重排」内的模块名称与算子标签。"
+        },
+        {
+          "id": "verify",
+          "name": "证据绑定生成与幻觉审计器",
+          "meaning": "逐句引用绑定、支持度检验与低幻觉交付",
+          "adaptation": "按你的论文方法替换「证据绑定生成与幻觉审计器」内的模块名称与算子标签。"
+        },
+        {
+          "id": "arrows",
+          "name": "离线到在线与审计回环",
+          "meaning": "索引供给、上下文送入生成与幻觉重检索回路",
+          "adaptation": "按你的论文方法替换「离线到在线与审计回环」内的模块名称与算子标签。"
+        }
+      ]
+    }
+  }
+]

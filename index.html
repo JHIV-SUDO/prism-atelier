@@ -47,7 +47,7 @@
         <div>
           <div class="eyebrow"><span class="pixel-star">✦</span> 顶刊系统总览 · 方法框架 · 理论流程图</div>
           <h1>让论文架构，清晰而克制<span class="square-dot">.</span></h1>
-          <p>检索 196 套顶刊 SVG 架构底稿，或直接导入你自己的论文 SVG，完成 Flat Academic 换肤、色盲校验与原生 PPTX 交付。</p>
+          <p>检索 212 套顶刊 SVG 架构底稿（含 16 套「具身智能 · 自动控制原理 · 计算机」全新旗舰图谱），或直接导入你自己的论文 SVG，完成 Flat Academic 换肤、色盲校验与导出交付。</p>
           <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
             <a class="ac-import-hero-btn" href="architecture-editor.html">↑ 打开在线架构精修工作室</a>
             <a class="button local-only-nav" href="architecture-agent.html" style="padding:7px 14px;font-size:12px">✦ 用论文方法描述生成架构图</a>
@@ -63,29 +63,32 @@
       <section class="search-section" aria-label="搜索架构图">
         <div class="searchbox">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h10v3h3v10h-3v3H5v-3H2V5h3zm1 3v2H5v6h2v2h6v-2h2V7h-2V5zm11 12h3v3h3v3h-3v-3h-3z" fill="currentColor"/></svg>
-          <input id="search" type="search" autocomplete="off" placeholder="搜索用途、模块、构图或编号，如：反馈、融合、离线在线、VA-103…" aria-label="搜索架构图">
+          <input id="search" type="search" autocomplete="off" placeholder="搜索方向、算法、构图或编号，如：具身智能、PID、MPC、PagedAttention、PA-001…" aria-label="搜索架构图">
           <button id="clear-search" hidden aria-label="清空搜索">×</button>
           <kbd>/</kbd>
         </div>
         <div class="search-hints">
-          <span>高频词</span>
-          <button data-query="反馈">反馈闭环</button>
-          <button data-query="融合">多源融合</button>
-          <button data-query="调度">路由调度</button>
-          <button data-query="并行">并行加速</button>
-          <button data-query="离线">离线/在线</button>
+          <span>热门方向</span>
+          <button data-query="VLA">具身 VLA</button>
+          <button data-query="PID">PID / ESO 控制</button>
+          <button data-query="MPC">MPC + CBF</button>
+          <button data-query="PagedAttention">LLM 推理</button>
+          <button data-query="人形">人形运控</button>
+          <button data-query="GraphRAG">GraphRAG</button>
           <span class="search-note">检索完整图解、语义部件与适用场景</span>
         </div>
-        <div class="paper-scenario-strip" id="scenario-strip" aria-label="论文高频构图场景">
-          <span class="strip-label">论文场景快筛：</span>
-          <button type="button" class="active" data-scenario="">全部 196 套</button>
+        <div class="paper-scenario-strip" id="scenario-strip" aria-label="重点方向与论文构图快筛">
+          <span class="strip-label">精选与方向：</span>
+          <button type="button" class="active" data-scenario="">全部 212 套</button>
+          <button type="button" class="flagship-pill-btn" data-flagship="1">✦ 精选旗舰 (16)</button>
+          <button type="button" class="domain-pill-btn" data-domain="具身智能">具身智能</button>
+          <button type="button" class="domain-pill-btn" data-domain="自动控制原理">自动控制原理</button>
+          <button type="button" class="domain-pill-btn" data-domain="计算机">计算机 / AI</button>
           <button type="button" data-scenario="composite">方法总览 Fig.1</button>
           <button type="button" data-scenario="control-loop">理论 / 反馈闭环</button>
-          <button type="button" data-scenario="pipeline">串行方法流水线</button>
-          <button type="button" data-scenario="parallel-fusion">多分支 / 跨模态融合</button>
-          <button type="button" data-scenario="offline-online">离线训练 + 在线推理</button>
-          <button type="button" data-scenario="layered">分层系统平台</button>
-          <button type="button" data-scenario="comparison">基线方案对照</button>
+          <button type="button" data-scenario="parallel-fusion">多分支融合</button>
+          <button type="button" data-scenario="offline-online">离线 + 在线</button>
+          <button type="button" data-scenario="layered">分层平台</button>
         </div>
       </section>
 
@@ -104,7 +107,7 @@
             <label for="kind">生成方式</label>
             <select id="kind"><option value="">全部方式</option><option value="vector">矢量编辑</option></select>
             <label for="sort">排序</label>
-            <select id="sort"><option value="number">编号顺序</option><option value="newest">最近加入</option><option value="name">名称排序</option></select>
+            <select id="sort"><option value="featured" selected>精选优先</option><option value="number">编号顺序</option><option value="newest">最近加入</option><option value="name">名称排序</option></select>
           </div>
         </div>
         <div id="active-query" hidden></div>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560">
+<defs>
+  <marker id="arr_1f4e79" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1F4E79"/></marker>
+  <marker id="arr_9a5416" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#9A5416"/></marker>
+  <marker id="arr_0e6b5e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0E6B5E"/></marker>
+</defs>
+<rect x="0" y="0" width="1120" height="560" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="40" y="38" font-size="14" font-weight="700" fill="#1F4E79" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Axiom 1</text>
+<text data-asset-key="e0002" x="40" y="68" font-size="22" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">State Isolation</text>
+<text data-asset-key="e0003" x="400" y="38" font-size="14" font-weight="700" fill="#0E6B5E" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Axiom 2</text>
+<text data-asset-key="e0004" x="400" y="68" font-size="22" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Fast Safe Action</text>
+<text data-asset-key="e0005" x="760" y="38" font-size="14" font-weight="700" fill="#9A5416" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Axiom 3</text>
+<text data-asset-key="e0006" x="760" y="68" font-size="22" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Slow Statistical Certification</text>
+<rect data-asset-key="e0007" x="40" y="96" width="310" height="108" rx="10" fill="#EFF4FA" stroke="#1F4E79" stroke-width="1.7"/>
+<text data-asset-key="e0008" x="195.0" y="120" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Active Adaptation Model</text>
+<text data-asset-key="e0009" x="195.0" y="140.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Updates online on current stream</text>
+<text data-asset-key="e0010" x="195.0" y="159.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Isolated from recovery anchor</text>
+<rect data-asset-key="e0011" x="40" y="228" width="310" height="108" rx="10" fill="#EFF4FA" stroke="#1F4E79" stroke-width="1.7"/>
+<text data-asset-key="e0012" x="195.0" y="252" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Verified Safe Anchor</text>
+<text data-asset-key="e0013" x="195.0" y="272.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Protected checkpoint for rollback</text>
+<text data-asset-key="e0014" x="195.0" y="291.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Baseline reference for gating</text>
+<rect data-asset-key="e0015" x="40" y="360" width="310" height="108" rx="10" fill="#EFF4FA" stroke="#1F4E79" stroke-width="1.7"/>
+<text data-asset-key="e0016" x="195.0" y="384" font-size="15" font-weight="700" fill="#1F4E79" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Immutable Source Model</text>
+<text data-asset-key="e0017" x="195.0" y="404.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Retains initial pre-shift state</text>
+<text data-asset-key="e0018" x="195.0" y="423.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zero catastrophic drift floor</text>
+<rect data-asset-key="e0019" x="400" y="96" width="310" height="108" rx="10" fill="#EEF7F4" stroke="#0E6B5E" stroke-width="1.7"/>
+<text data-asset-key="e0020" x="555.0" y="120" font-size="15" font-weight="700" fill="#0E6B5E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Inspect Active Predictions</text>
+<text data-asset-key="e0021" x="555.0" y="140.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Evaluate collapse indicators</text>
+<text data-asset-key="e0022" x="555.0" y="159.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Run lightweight periodic probe</text>
+<rect data-asset-key="e0023" x="400" y="228" width="310" height="108" rx="10" fill="#EEF7F4" stroke="#0E6B5E" stroke-width="1.7"/>
+<text data-asset-key="e0024" x="555.0" y="252" font-size="15" font-weight="700" fill="#0E6B5E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Decision &amp; Output Gate</text>
+<text data-asset-key="e0025" x="555.0" y="272.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Serve active logits when safe</text>
+<text data-asset-key="e0026" x="555.0" y="291.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Switch to safe anchor on risk</text>
+<rect data-asset-key="e0027" x="400" y="360" width="310" height="108" rx="10" fill="#EEF7F4" stroke="#0E6B5E" stroke-width="1.7"/>
+<text data-asset-key="e0028" x="555.0" y="384" font-size="15" font-weight="700" fill="#0E6B5E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Fallback &amp; Quarantine</text>
+<text data-asset-key="e0029" x="555.0" y="404.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">After repeated anchor takeover</text>
+<text data-asset-key="e0030" x="555.0" y="423.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Quarantine unstable update rule</text>
+<rect data-asset-key="e0031" x="760" y="96" width="310" height="108" rx="10" fill="#FDF5EC" stroke="#9A5416" stroke-width="1.7"/>
+<text data-asset-key="e0032" x="915.0" y="120" font-size="15" font-weight="700" fill="#8C4B0C" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Query Paired Predictions</text>
+<text data-asset-key="e0033" x="915.0" y="140.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Score sparse verification subset</text>
+<text data-asset-key="e0034" x="915.0" y="159.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Log pairs before labels arrive</text>
+<rect data-asset-key="e0035" x="760" y="228" width="310" height="108" rx="10" fill="#FDF5EC" stroke="#9A5416" stroke-width="1.7"/>
+<text data-asset-key="e0036" x="915.0" y="252" font-size="15" font-weight="700" fill="#8C4B0C" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Test Delayed Gains</text>
+<text data-asset-key="e0037" x="915.0" y="272.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Sequential anytime-valid test</text>
+<text data-asset-key="e0038" x="915.0" y="291.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Shared trajectory error budget</text>
+<rect data-asset-key="e0039" x="760" y="360" width="310" height="108" rx="10" fill="#FDF5EC" stroke="#9A5416" stroke-width="1.7"/>
+<text data-asset-key="e0040" x="915.0" y="384" font-size="15" font-weight="700" fill="#8C4B0C" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Promote or Veto State</text>
+<text data-asset-key="e0041" x="915.0" y="404.0" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Promote certified new anchor</text>
+<text data-asset-key="e0042" x="915.0" y="423.5" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Or restore active model safely</text>
+<path data-asset-key="e0043" d="M 350 150 L 398 150" fill="none" stroke="#1F4E79" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f4e79)"/>
+<path data-asset-key="e0044" d="M 710 150 L 758 150" fill="none" stroke="#9A5416" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_9a5416)"/>
+<path data-asset-key="e0045" d="M 555 204 L 555 226" fill="none" stroke="#0E6B5E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_0e6b5e)"/>
+<path data-asset-key="e0046" d="M 555 336 L 555 358" fill="none" stroke="#0E6B5E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_0e6b5e)"/>
+<path data-asset-key="e0047" d="M 915 204 L 915 226" fill="none" stroke="#9A5416" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_9a5416)"/>
+<path data-asset-key="e0048" d="M 915 336 L 915 358" fill="none" stroke="#9A5416" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_9a5416)"/>
+<path data-asset-key="e0049" d="M 915 468 L 915 524 L 374 524 L 374 176 L 352 176" fill="none" stroke="#9A5416" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_9a5416)"/>
+<path data-asset-key="e0050" d="M 374 282 L 352 282" fill="none" stroke="#9A5416" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_9a5416)"/>
+<rect data-asset-key="e0051" x="520" y="510" width="260" height="28" rx="14" fill="#FFFFFF" stroke="#9A5416" stroke-width="1.1"/>
+<text data-asset-key="e0052" x="650" y="528.5" font-size="12.5" font-weight="700" fill="#8C4B0C" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Certified State for Subsequent Blocks</text>
+</svg>

@@ -1,0 +1,73 @@
+{
+  "asset_id": "flagship.llm-disaggregated-inference",
+  "display_code": "PA-003",
+  "title": "大模型 PD 分离推理引擎与异构 GPU 分页显存调度架构",
+  "summary": "计算机系统顶会（OSDI / SOSP / ASPLOS）扁平学术风重制：三层清冽架构呈现 SLO 全局路由、Prefill/Decode 算力解耦、RDMA 零拷贝 KV 迁移与 PagedAttention 显存分页块网格。",
+  "suitable_for": [
+    "适用于「计算机」方向顶刊 / 顶会论文的方法总览图（Figure 1）或核心机理框图",
+    "支持在线工作室一键切换 6 套顶刊学术色板、双击改字、拖动模块与 6 维印刷质检"
+  ],
+  "not_suitable_for": [
+    "不建议在概念架构图中直接塞入原始实验统计柱状图或散点结果图"
+  ],
+  "reading_order": [
+    "系统架构标题栏：大模型 PD 分离推理与异构 GPU 显存分页调度",
+    "全局控制面与 SLO 路由调度器：请求准入、前缀命中预测与 TTFT/TPOT 目标拆解",
+    "计算密集型 Prefill GPU 实例池：长上下文 Chunked Prefill 并行计算与 KV 生成",
+    "高速零拷贝 KV 迁移通道：NVLink / RDMA GPUDirect 层间异步流水传输",
+    "带宽密集型 Decode GPU 实例池：Continuous Batching、投机解码与流式 Token 输出"
+  ],
+  "design": {
+    "layout": "采用顶刊 Flat Academic 清晰分区与白底虚线分组外框，层级秩序明确。",
+    "color": "遵循 WCAG >= 4.5:1 对比度与同色浅填深边，色盲与灰度打印依然可区分。",
+    "typography": "无禁用英文破折号，无文字斜切变形，双栏缩印清晰可读。"
+  },
+  "adaptation": [
+    "点击「打开在线架构精修工作室」，直接在浏览器中点击任意模块换色、拖拽或双击改写文字。",
+    "如需统一全篇论文风格，可在右侧色板一键整图换肤（PRISM / AEGIS / Cell / NeurIPS 等）。",
+    "导出前使用「顶刊质检 QA」检查双栏缩印字号、对比度与色盲效果。"
+  ],
+  "checks": [
+    "核对所有英文标签不含禁用破折号（-- / — / –）",
+    "使用 IEEE / Nature 双栏模拟检查缩印后最小字号是否 >= 7 pt",
+    "开启绿色盲与灰度预览确认模块层次依然可区分"
+  ],
+  "parts": [
+    {
+      "id": "header",
+      "name": "系统架构标题栏",
+      "meaning": "大模型 PD 分离推理与异构 GPU 显存分页调度",
+      "adaptation": "按你的论文方法替换「系统架构标题栏」内的模块名称与算子标签。"
+    },
+    {
+      "id": "router",
+      "name": "全局控制面与 SLO 路由调度器",
+      "meaning": "请求准入、前缀命中预测与 TTFT/TPOT 目标拆解",
+      "adaptation": "按你的论文方法替换「全局控制面与 SLO 路由调度器」内的模块名称与算子标签。"
+    },
+    {
+      "id": "prefill",
+      "name": "计算密集型 Prefill GPU 实例池",
+      "meaning": "长上下文 Chunked Prefill 并行计算与 KV 生成",
+      "adaptation": "按你的论文方法替换「计算密集型 Prefill GPU 实例池」内的模块名称与算子标签。"
+    },
+    {
+      "id": "rdma",
+      "name": "高速零拷贝 KV 迁移通道",
+      "meaning": "NVLink / RDMA GPUDirect 层间异步流水传输",
+      "adaptation": "按你的论文方法替换「高速零拷贝 KV 迁移通道」内的模块名称与算子标签。"
+    },
+    {
+      "id": "decode",
+      "name": "带宽密集型 Decode GPU 实例池",
+      "meaning": "Continuous Batching、投机解码与流式 Token 输出",
+      "adaptation": "按你的论文方法替换「带宽密集型 Decode GPU 实例池」内的模块名称与算子标签。"
+    },
+    {
+      "id": "memory",
+      "name": "三级分层显存与持久化缓存体系",
+      "meaning": "HBM3E -> Host DRAM -> NVMe SSD 异步换入换出",
+      "adaptation": "按你的论文方法替换「三级分层显存与持久化缓存体系」内的模块名称与算子标签。"
+    }
+  ]
+}

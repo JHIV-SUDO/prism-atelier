@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560">
+<defs>
+  <marker id="arr_00869e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00869E"/></marker>
+  <marker id="arr_2a9d78" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2A9D78"/></marker>
+  <marker id="arr_b97317" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B97317"/></marker>
+</defs>
+<rect x="0" y="0" width="1160" height="560" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="28" y="36" font-size="19" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Event-Triggered Adaptive Sliding Mode Control over Band-Limited Networks (NCS)</text>
+<text data-asset-key="e0002" x="28" y="56" font-size="12" font-weight="normal" fill="#5B6B82" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">Zeno-Free Triggering Law, Communication Delay Compensation, Chattering-Free SMC, and Lyapunov Stability</text>
+<rect data-asset-key="e0003" x="946" y="18" width="186" height="28" rx="14.0" fill="#FEF6E7" stroke="#B97317" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1039.0" y="36.2" font-size="12" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Control · IEEE TCNS</text>
+<rect data-asset-key="e0005" x="28" y="86" width="482" height="224" rx="12" fill="#F7FAFD" stroke="#2C4A7E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="73" width="447.4" height="24" rx="12" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="267.7" y="89.5" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">1. Adaptive Sliding Mode Controller (Remote Node)</text>
+<rect data-asset-key="e0008" x="48" y="118" width="212" height="82" rx="10" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0009" x="154.0" y="142" font-size="12.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Sliding Surface s(t)</text>
+<text data-asset-key="e0010" x="154.0" y="162" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">s = C e(t) + lambda ∫e dt</text>
+<text data-asset-key="e0011" x="154.0" y="180" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Fast Finite-Time Reach</text>
+<rect data-asset-key="e0012" x="282" y="118" width="210" height="82" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0013" x="387.0" y="142" font-size="12.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Adaptive Switching Law</text>
+<text data-asset-key="e0014" x="387.0" y="162" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">u_sw = -k_hat(t) sat(s / phi)</text>
+<text data-asset-key="e0015" x="387.0" y="180" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Chattering Suppression ↓</text>
+<rect data-asset-key="e0016" x="48" y="218" width="444" height="74" rx="10" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0017" x="270.0" y="242" font-size="12.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Adaptive Gain &amp; Uncertainty Estimator</text>
+<text data-asset-key="e0018" x="270.0" y="262" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">dk_hat/dt = rho * ||s|| - mu * k_hat   (No Prior Bound Needed)</text>
+<text data-asset-key="e0019" x="270.0" y="280" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Robust to Matched &amp; Mismatched Uncertainties</text>
+<path data-asset-key="e0020" d="M 260 159 L 280 159" fill="none" stroke="#00869E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<rect data-asset-key="e0021" x="542" y="112" width="214" height="174" rx="14" fill="#FEF6E7" stroke="#B97317" stroke-width="1.7"/>
+<text data-asset-key="e0022" x="649" y="142" font-size="14" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Wireless / CAN Network</text>
+<rect data-asset-key="e0023" x="560" y="158" width="178" height="52" rx="10" fill="#FFFFFF" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0024" x="649.0" y="182" font-size="11.5" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Network Delay &amp; Drop</text>
+<text data-asset-key="e0025" x="649.0" y="202.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">tau_k in [0, tau_max]</text>
+<rect data-asset-key="e0026" x="560" y="222" width="178" height="52" rx="10" fill="#FDECE8" stroke="#E0583A" stroke-width="1.4"/>
+<text data-asset-key="e0027" x="649.0" y="246" font-size="11.5" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zero-Order Hold (ZOH)</text>
+<text data-asset-key="e0028" x="649.0" y="266.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">u(t) = u(t_k), t in [t_k, t_k+1)</text>
+<rect data-asset-key="e0029" x="788" y="86" width="344" height="224" rx="12" fill="#F5FBF8" stroke="#2A9D78" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0030" x="804" y="73" width="316" height="24" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.1"/>
+<text data-asset-key="e0031" x="962.0" y="89.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2. Nonlinear Physical Plant &amp; Sensing</text>
+<rect data-asset-key="e0032" x="808" y="120" width="304" height="92" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<rect data-asset-key="e0033" x="809" y="121" width="302" height="30" rx="9" fill="#D2EFE4" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0034" d="M 808 151 L 1112 151" fill="none" stroke="#2A9D78" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0035" x="960.0" y="141" font-size="13" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Uncertain Nonlinear Plant</text>
+<text data-asset-key="e0036" x="960.0" y="172" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">dx/dt = f(x) + B (u(t_k) + d(t))</text>
+<text data-asset-key="e0037" x="960.0" y="190" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Matched Disturbance &amp; Param Drift</text>
+<text data-asset-key="e0038" x="960.0" y="208" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Cyber-Physical Actuator Execution</text>
+<rect data-asset-key="e0039" x="808" y="228" width="304" height="66" rx="10" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0040" x="960.0" y="252" font-size="12.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Smart Sensor Sampling</text>
+<text data-asset-key="e0041" x="960.0" y="272" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Continuous State Monitor x(t)</text>
+<text data-asset-key="e0042" x="960.0" y="290" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Local Trigger Error e_m = x(t_k) - x(t)</text>
+<path data-asset-key="e0043" d="M 960 212 L 960 226" fill="none" stroke="#2A9D78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<path data-asset-key="e0044" d="M 510 198 L 540 198" fill="none" stroke="#00869E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0045" d="M 756 198 L 806 166" fill="none" stroke="#B97317" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b97317)"/>
+<rect data-asset-key="e0046" x="448" y="346" width="684" height="168" rx="12" fill="#F3FAFC" stroke="#00869E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0047" x="464" y="333" width="533.4" height="24" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.1"/>
+<text data-asset-key="e0048" x="730.7" y="349.5" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3. Event-Triggered Mechanism (ETM) · Bandwidth Saving ↓ 68%</text>
+<rect data-asset-key="e0049" x="470" y="378" width="222" height="114" rx="7" fill="#FFFFFF" stroke="#B97317" stroke-width="1.2"/>
+<path data-asset-key="e0050" d="M 480 478 L 682 478" fill="none" stroke="#64748B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0051" d="M 480 404 L 682 404" fill="none" stroke="#E0583A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path data-asset-key="e0052" d="M 507.28 478 L 507.28 407.8" fill="none" stroke="#0E7490" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle data-asset-key="e0053" cx="507.28" cy="407.8" r="3.2" fill="#0E7490" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0054" d="M 538.32 478 L 538.32 418.72" fill="none" stroke="#0E7490" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle data-asset-key="e0055" cx="538.32" cy="418.72" r="3.2" fill="#0E7490" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0056" d="M 592.64 478 L 592.64 403.9" fill="none" stroke="#0E7490" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle data-asset-key="e0057" cx="592.64" cy="403.9" r="3.2" fill="#0E7490" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0058" d="M 643.0799999999999 478 L 643.0799999999999 415.6" fill="none" stroke="#0E7490" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle data-asset-key="e0059" cx="643.0799999999999" cy="415.6" r="3.2" fill="#0E7490" stroke="none" stroke-width="0"/>
+<text data-asset-key="e0060" x="680" y="394" font-size="9.5" font-weight="700" fill="#AF381E" text-anchor="end" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">||e(t)|| &gt; σ||x||</text>
+<rect data-asset-key="e0061" x="714" y="378" width="396" height="114" rx="10" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0062" x="912.0" y="402" font-size="12.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Dynamic Triggering Gate (Zeno-Free)</text>
+<text data-asset-key="e0063" x="912.0" y="422" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Trigger Instant:  t_{k+1} = inf { t &gt; t_k : ||e_m(t)||^2 &gt;= sigma ||x(t)||^2 + eta(t) }</text>
+<text data-asset-key="e0064" x="912.0" y="440" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Min Inter-Event Time:  t_{k+1} - t_k &gt;= T_min &gt; 0  (Strictly Zeno-Free)</text>
+<text data-asset-key="e0065" x="912.0" y="458" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Only Broadcasts Packet x(t_k) When State Deviation Exceeds Threshold</text>
+<rect data-asset-key="e0066" x="28" y="346" width="386" height="168" rx="10" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.4"/>
+<rect data-asset-key="e0067" x="29" y="347" width="384" height="30" rx="9" fill="#E4DDF5" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0068" d="M 28 377 L 414 377" fill="none" stroke="#7F72AE" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0069" x="221.0" y="367" font-size="13" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">4. Lyapunov Stability Proof &amp; Guarantees</text>
+<text data-asset-key="e0070" x="221.0" y="398.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Lyapunov Candidate:  V = 0.5 s^T s + 0.5 rho^-1 (k_hat - k*)^2 + eta</text>
+<text data-asset-key="e0071" x="221.0" y="416.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Derivative Bound:    dV/dt &lt;= -c_1 ||s|| - c_2 eta  &lt;  0</text>
+<text data-asset-key="e0072" x="221.0" y="435.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Ultimate Uniform Boundedness (UUB) under Network Delay</text>
+<text data-asset-key="e0073" x="221.0" y="453.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Packet Transmission Reduced by 68.4% ↓ vs Periodic Sampling</text>
+<path data-asset-key="e0074" d="M 960 294 L 960 344" fill="none" stroke="#2A9D78" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<path data-asset-key="e0075" d="M 448 430 L 430 430 L 430 326 L 269 326 L 269 312" fill="none" stroke="#00869E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3" marker-end="url(#arr_00869e)"/>
+<rect data-asset-key="e0076" x="288" y="315" width="134" height="22" rx="11" fill="#FFFFFF" stroke="#00869E" stroke-width="1.0"/>
+<text data-asset-key="e0077" x="355" y="330" font-size="11" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Triggered x(t_k)</text>
+<rect data-asset-key="e0078" x="28" y="526" width="1104" height="22" rx="6" fill="#F7FAFD" stroke="#D8E2EE" stroke-width="1.0"/>
+<text data-asset-key="e0079" x="580" y="541" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Verified Metrics:  Chattering Amplitude ↓ 81%   |   Communication Load ↓ 68%   |   Zero Zeno Behavior   |   Robust to 40 ms Delay</text>
+</svg>

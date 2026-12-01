@@ -2235,3 +2235,48 @@ dialog.ac-dialog-fallback {
   text-align: center;
 }
 
+
+/* ==================== Flagship Cards & Domain Quick Filters ==================== */
+body:not(.theme-legacy-paper) .chart-card.is-flagship {
+  border-color: color-mix(in srgb, var(--ac-hero, #00869e) 36%, var(--ac-border, #d8e2ee));
+}
+body:not(.theme-legacy-paper) .chart-card.is-flagship:hover {
+  border-color: var(--ac-hero, #00869e);
+}
+body:not(.theme-legacy-paper) .card-number.flagship-code {
+  background: linear-gradient(135deg, var(--ac-hero-dark, #00697b), var(--ac-navy, #2c4a7e)) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+  box-shadow: 0 2px 6px rgba(0, 105, 123, 0.22);
+}
+body[data-theme="midnight-obsidian"] .card-number.flagship-code {
+  background: linear-gradient(135deg, #0ea5e9, #4f46e5) !important;
+  color: #ffffff !important;
+}
+body:not(.theme-legacy-paper) .tag.domain-tag {
+  background: color-mix(in srgb, var(--ac-hero, #00869e) 14%, transparent);
+  color: var(--ac-hero-dark, #00697b);
+  font-weight: 700;
+}
+body[data-theme="midnight-obsidian"] .tag.domain-tag {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7dd3fc;
+}
+.paper-scenario-strip .flagship-pill-btn {
+  border-color: color-mix(in srgb, var(--ac-hero, #00869e) 48%, transparent) !important;
+  color: var(--ac-hero-dark, #00697b) !important;
+  font-weight: 700 !important;
+}
+.paper-scenario-strip .flagship-pill-btn.active {
+  background: var(--ac-hero-dark, #00697b) !important;
+  color: #ffffff !important;
+  border-color: var(--ac-hero-dark, #00697b) !important;
+}
+.paper-scenario-strip .domain-pill-btn {
+  font-weight: 600 !important;
+}
+.paper-scenario-strip .domain-pill-btn.active {
+  background: var(--ac-navy, #2c4a7e) !important;
+  color: #ffffff !important;
+  border-color: var(--ac-navy, #2c4a7e) !important;
+}

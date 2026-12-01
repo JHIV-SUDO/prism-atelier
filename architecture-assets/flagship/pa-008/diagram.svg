@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 620" width="1180" height="620">
+<defs>
+  <marker id="arr_e0583a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E0583A"/></marker>
+  <marker id="arr_b97317" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B97317"/></marker>
+  <marker id="arr_00869e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00869E"/></marker>
+  <marker id="arr_2c4a7e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2C4A7E"/></marker>
+  <marker id="arr_7f72ae" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7F72AE"/></marker>
+</defs>
+<rect x="0" y="0" width="1180" height="620" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="30" y="34" font-size="18.5" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">(a) Physics-Informed Reconstruction, Transport &amp; Soft-Sensing Framework</text>
+<text data-asset-key="e0002" x="30" y="53" font-size="12" font-weight="normal" fill="#5B6B82" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">Right-Censored Spectral Recovery, Integral Conservation Operators, and Quality-Gated Cross-Domain Fusion</text>
+<rect data-asset-key="e0003" x="968" y="16" width="184" height="28" rx="14.0" fill="#E0F4F8" stroke="#00869E" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1060.0" y="34.2" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Control · Nature Eng.</text>
+<rect data-asset-key="e0005" x="28" y="82" width="224" height="444" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="69" width="196" height="24" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="142.0" y="85.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Physical Process &amp; Sensors</text>
+<rect data-asset-key="e0008" x="44" y="108" width="192" height="114" rx="9" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<rect data-asset-key="e0009" x="60" y="122" width="160" height="52" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+<path data-asset-key="e0010" d="M 66.0 150.6 L 74.7 144.1 L 83.4 139.0 L 92.1 136.3 L 100.8 136.5 L 109.5 139.3 L 118.2 143.8 L 126.9 148.2 L 135.6 151.0 L 144.4 152.1 L 153.1 152.2 L 161.8 152.1 L 170.5 151.6 L 179.2 149.6 L 187.9 145.7 L 196.6 141.0 L 205.3 137.3 L 214.0 136.0" fill="none" stroke="#00869E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0011" x="140" y="194" font-size="13" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Industrial Reactor Core</text>
+<text data-asset-key="e0012" x="140" y="211" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Multi-Physics Process</text>
+<rect data-asset-key="e0013" x="44" y="236" width="192" height="86" rx="10" fill="#FDECE8" stroke="#E0583A" stroke-width="1.4"/>
+<text data-asset-key="e0014" x="140.0" y="260" font-size="14" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Optical Spectra</text>
+<text data-asset-key="e0015" x="140.0" y="280" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2048-ch High-Rate</text>
+<text data-asset-key="e0016" x="140.0" y="298" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">ADC Clip &amp; Occlusion</text>
+<rect data-asset-key="e0017" x="44" y="334" width="192" height="86" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0018" x="140.0" y="358" font-size="14" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">PLC Flow Telemetry</text>
+<text data-asset-key="e0019" x="140.0" y="378" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">0.5 s Packet Stream</text>
+<text data-asset-key="e0020" x="140.0" y="396" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">ZOH &amp; Clock Drift</text>
+<rect data-asset-key="e0021" x="44" y="432" width="192" height="82" rx="10" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.4"/>
+<text data-asset-key="e0022" x="140.0" y="456" font-size="14" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Delayed Off-Gas</text>
+<text data-asset-key="e0023" x="140.0" y="476" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Variable Lag Kernel</text>
+<text data-asset-key="e0024" x="140.0" y="494" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Train Folds Only</text>
+<rect data-asset-key="e0025" x="284" y="82" width="266" height="212" rx="12" fill="#F7FAFD" stroke="#00869E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0026" x="300" y="69" width="238" height="24" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.1"/>
+<text data-asset-key="e0027" x="419.0" y="85.5" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Stage 1: Spectral Recovery</text>
+<rect data-asset-key="e0028" x="300" y="110" width="54" height="24" rx="12.0" fill="#FDECE8" stroke="#E0583A" stroke-width="1.3"/>
+<text data-asset-key="e0029" x="327.0" y="125.85" font-size="11" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Clip</text>
+<rect data-asset-key="e0030" x="360" y="110" width="54" height="24" rx="12.0" fill="#FEF6E7" stroke="#B97317" stroke-width="1.3"/>
+<text data-asset-key="e0031" x="387.0" y="125.85" font-size="11" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Near</text>
+<rect data-asset-key="e0032" x="420" y="110" width="54" height="24" rx="12.0" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.3"/>
+<text data-asset-key="e0033" x="447.0" y="125.85" font-size="11" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Dim</text>
+<rect data-asset-key="e0034" x="480" y="110" width="54" height="24" rx="12.0" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.3"/>
+<text data-asset-key="e0035" x="507.0" y="125.85" font-size="11" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Valid</text>
+<rect data-asset-key="e0036" x="300" y="146" width="234" height="62" rx="10" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0037" x="417.0" y="170" font-size="12.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Right-Censored Decomposition</text>
+<text data-asset-key="e0038" x="417.0" y="190" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">B-Spline + Peak Dict + Rank-5</text>
+<rect data-asset-key="e0039" x="300" y="220" width="112" height="58" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+<text data-asset-key="e0040" x="356.0" y="244" font-size="12" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Offline Fit</text>
+<text data-asset-key="e0041" x="356.0" y="264.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3D Surface</text>
+<rect data-asset-key="e0042" x="422" y="220" width="112" height="58" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0043" x="478.0" y="244" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Online Causal</text>
+<text data-asset-key="e0044" x="478.0" y="264.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Fixed Dict.</text>
+<rect data-asset-key="e0045" x="284" y="314" width="266" height="212" rx="12" fill="#F7FAFD" stroke="#2C4A7E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0046" x="300" y="301" width="238" height="24" rx="12" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.1"/>
+<text data-asset-key="e0047" x="419.0" y="317.5" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Stage 2: Transport Operator</text>
+<rect data-asset-key="e0048" x="300" y="342" width="234" height="68" rx="10" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0049" x="417.0" y="366" font-size="12.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Integral Conservation Solver</text>
+<text data-asset-key="e0050" x="417.0" y="386" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Nonneg. B-Spline + Exact Mass</text>
+<rect data-asset-key="e0051" x="300" y="424" width="234" height="86" rx="10" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0052" x="417.0" y="448" font-size="12.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Flow-Coordinate Kernel</text>
+<text data-asset-key="e0053" x="417.0" y="468" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Progress U(t) = V(t) - V(0)</text>
+<text data-asset-key="e0054" x="417.0" y="486" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Gamma Lag &amp; Causal State</text>
+<rect data-asset-key="e0055" x="584" y="82" width="274" height="444" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0056" x="600" y="69" width="246" height="24" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.1"/>
+<text data-asset-key="e0057" x="723.0" y="85.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Stage 3: Quality-Gated Fusion</text>
+<rect data-asset-key="e0058" x="602" y="112" width="112" height="68" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0059" x="658.0" y="136" font-size="13" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">GBDT</text>
+<text data-asset-key="e0060" x="658.0" y="156" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Tree Residual</text>
+<rect data-asset-key="e0061" x="728" y="112" width="112" height="68" rx="10" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.4"/>
+<text data-asset-key="e0062" x="784.0" y="136" font-size="13" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">TCN-16</text>
+<text data-asset-key="e0063" x="784.0" y="156" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Causal Conv</text>
+<rect data-asset-key="e0064" x="602" y="198" width="238" height="66" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0065" x="721.0" y="222" font-size="13" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Adaptive Quality Gate a(q)</text>
+<text data-asset-key="e0066" x="721.0" y="242.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Fault-Trained Weight in [0, 1]</text>
+<rect data-asset-key="e0067" x="602" y="282" width="238" height="66" rx="10" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0068" x="721.0" y="306" font-size="13" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Shared Prior + Group Offset</text>
+<text data-asset-key="e0069" x="721.0" y="326.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Nonnegative Residual Fusion</text>
+<rect data-asset-key="e0070" x="602" y="366" width="238" height="64" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0071" x="721.0" y="390" font-size="13" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Nested-CV Simplex Stack</text>
+<text data-asset-key="e0072" x="721.0" y="410.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">w &gt;= 0, Sum(w) = 1</text>
+<rect data-asset-key="e0073" x="602" y="452" width="112" height="46" rx="23.0" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.3"/>
+<text data-asset-key="e0074" x="658.0" y="479.2" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Nowcast (0s)</text>
+<rect data-asset-key="e0075" x="728" y="452" width="112" height="46" rx="23.0" fill="#E0F4F8" stroke="#00869E" stroke-width="1.3"/>
+<text data-asset-key="e0076" x="784.0" y="479.2" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Lookahead ↑</text>
+<rect data-asset-key="e0077" x="886" y="82" width="266" height="212" rx="12" fill="#FFFFFF" stroke="#B97317" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0078" x="902" y="69" width="238" height="24" rx="12" fill="#FFFFFF" stroke="#B97317" stroke-width="1.1"/>
+<text data-asset-key="e0079" x="1021.0" y="85.5" font-size="12" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">(b) Censored Identifiability</text>
+<rect data-asset-key="e0080" x="902" y="112" width="234" height="48" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0081" x="1019.0" y="136" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Unclipped -&gt; Pseudo-Huber</text>
+<rect data-asset-key="e0082" x="902" y="170" width="234" height="48" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0083" x="1019.0" y="194" font-size="12" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Clipped -&gt; Survival Loss</text>
+<rect data-asset-key="e0084" x="902" y="228" width="234" height="48" rx="10" fill="#FDECE8" stroke="#E0583A" stroke-width="1.4"/>
+<text data-asset-key="e0085" x="1019.0" y="252" font-size="12" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Occluded -&gt; Honest Interval</text>
+<rect data-asset-key="e0086" x="886" y="314" width="266" height="212" rx="12" fill="#FFFFFF" stroke="#7F72AE" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0087" x="902" y="301" width="215.2" height="24" rx="12" fill="#FFFFFF" stroke="#7F72AE" stroke-width="1.1"/>
+<text data-asset-key="e0088" x="1009.6" y="317.5" font-size="12" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">(c) Dual-Regime Gating</text>
+<rect data-asset-key="e0089" x="902" y="344" width="234" height="70" rx="10" fill="#FDECE8" stroke="#E0583A" stroke-width="1.4"/>
+<text data-asset-key="e0090" x="1019.0" y="368" font-size="12.5" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Low Optical Quality</text>
+<text data-asset-key="e0091" x="1019.0" y="388" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Gate -&gt; 0, Safe Prior Fallback</text>
+<rect data-asset-key="e0092" x="902" y="430" width="234" height="70" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0093" x="1019.0" y="454" font-size="12.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">High Optical Quality</text>
+<text data-asset-key="e0094" x="1019.0" y="474" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Gate -&gt; 1, Active Residual ↑</text>
+<rect data-asset-key="e0095" x="28" y="544" width="1124" height="58" rx="10" fill="#F7FAFD" stroke="#B6C6DA" stroke-width="1.2"/>
+<rect data-asset-key="e0096" x="42" y="558" width="128" height="30" rx="15.0" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.3"/>
+<text data-asset-key="e0097" x="106.0" y="577.025" font-size="11.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Validation Protocol</text>
+<rect data-asset-key="e0098" x="186" y="551" width="226" height="44" rx="7" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.2"/>
+<text data-asset-key="e0099" x="299" y="569" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Observation Physics</text>
+<text data-asset-key="e0100" x="299" y="586" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Censoring &amp; Mass Closure</text>
+<rect data-asset-key="e0101" x="424" y="551" width="226" height="44" rx="7" fill="#FEF6E7" stroke="#B97317" stroke-width="1.2"/>
+<text data-asset-key="e0102" x="537" y="569" font-size="12" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Online Causality</text>
+<text data-asset-key="e0103" x="537" y="586" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Strict Prefix &amp; Zero Leak</text>
+<rect data-asset-key="e0104" x="662" y="551" width="226" height="44" rx="7" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.2"/>
+<text data-asset-key="e0105" x="775" y="569" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Cross-Unit Transfer</text>
+<text data-asset-key="e0106" x="775" y="586" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zero-Shot Domain Shift</text>
+<rect data-asset-key="e0107" x="900" y="551" width="226" height="44" rx="7" fill="#FDECE8" stroke="#E0583A" stroke-width="1.2"/>
+<text data-asset-key="e0108" x="1013" y="569" font-size="12" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Gain Falsification</text>
+<text data-asset-key="e0109" x="1013" y="586" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Stage Swap &amp; Stress Test</text>
+<path data-asset-key="e0110" d="M 252 265 L 282 190" fill="none" stroke="#E0583A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_e0583a)"/>
+<path data-asset-key="e0111" d="M 252 375 L 282 410" fill="none" stroke="#B97317" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b97317)"/>
+<path data-asset-key="e0112" d="M 550 185 L 582 185" fill="none" stroke="#00869E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0113" d="M 550 415 L 582 320" fill="none" stroke="#2C4A7E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<path data-asset-key="e0114" d="M 858 200 L 884 200" fill="none" stroke="#B97317" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b97317)"/>
+<path data-asset-key="e0115" d="M 858 410 L 884 410" fill="none" stroke="#7F72AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_7f72ae)"/>
+</svg>

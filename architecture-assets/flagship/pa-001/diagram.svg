@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560">
+<defs>
+  <marker id="arr_00869e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00869E"/></marker>
+  <marker id="arr_2c4a7e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2C4A7E"/></marker>
+  <marker id="arr_2a9d78" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2A9D78"/></marker>
+  <marker id="arr_7f72ae" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7F72AE"/></marker>
+  <marker id="arr_b97317" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B97317"/></marker>
+</defs>
+<rect x="0" y="0" width="1160" height="560" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="28" y="36" font-size="20" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Embodied Vision-Language-Action (VLA) Closed-Loop World Model</text>
+<text data-asset-key="e0002" x="28" y="56" font-size="12.5" font-weight="normal" fill="#5B6B82" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">Multimodal Observation Encoding, Latent World Dynamics, and Action-Chunking Policy Execution</text>
+<rect data-asset-key="e0003" x="946" y="18" width="186" height="28" rx="14.0" fill="#E0F4F8" stroke="#00869E" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1039.0" y="36.2" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Embodied · CVPR / RSS</text>
+<rect data-asset-key="e0005" x="28" y="86" width="232" height="366" rx="12" fill="#F7FAFD" stroke="#2C4A7E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="73" width="198.0" height="24" rx="12" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="143.0" y="89.5" font-size="12" font-weight="700" fill="#2C4A7E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">1. Multimodal Inputs</text>
+<rect data-asset-key="e0008" x="46" y="118" width="196" height="94" rx="9" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<rect data-asset-key="e0009" x="64" y="153" width="36" height="24" rx="5" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4"/>
+<rect data-asset-key="e0010" x="74" y="148" width="14" height="6" rx="2" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.2"/>
+<circle data-asset-key="e0011" cx="82" cy="165" r="7.5" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4"/>
+<circle data-asset-key="e0012" cx="82" cy="165" r="3" fill="#2C4A7E" stroke="none" stroke-width="0"/>
+<text data-asset-key="e0013" x="168" y="152" font-size="13.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">RGB-D Views</text>
+<text data-asset-key="e0014" x="168" y="171" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Wrist + Exo Cameras</text>
+<text data-asset-key="e0015" x="168" y="189" font-size="11" font-weight="normal" fill="#5B6B82" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">224x224 Patch Grid</text>
+<rect data-asset-key="e0016" x="46" y="228" width="196" height="92" rx="10" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.4"/>
+<text data-asset-key="e0017" x="144.0" y="252" font-size="14" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Language Goal</text>
+<text data-asset-key="e0018" x="144.0" y="272.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Natural Task Prompt</text>
+<text data-asset-key="e0019" x="144.0" y="290.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Sub-goal Decomposition</text>
+<text data-asset-key="e0020" x="144.0" y="309.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Token Embeddings</text>
+<rect data-asset-key="e0021" x="46" y="336" width="196" height="96" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0022" x="144.0" y="360" font-size="14" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Proprioception</text>
+<text data-asset-key="e0023" x="144.0" y="380.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">7-DoF Joint Angles</text>
+<text data-asset-key="e0024" x="144.0" y="398.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Gripper Force &amp; Pose</text>
+<text data-asset-key="e0025" x="144.0" y="417.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">History Window H=8</text>
+<rect data-asset-key="e0026" x="298" y="86" width="366" height="366" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0027" x="314" y="73" width="318.4" height="24" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.1"/>
+<text data-asset-key="e0028" x="473.2" y="89.5" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2. Multimodal Bridge &amp; World Model</text>
+<rect data-asset-key="e0029" x="318" y="118" width="152" height="112" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<rect data-asset-key="e0030" x="319" y="119" width="150" height="30" rx="9" fill="#CBEBF2" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0031" d="M 318 149 L 470 149" fill="none" stroke="#00869E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0032" x="394.0" y="139" font-size="14" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Vision Encoder</text>
+<text data-asset-key="e0033" x="394.0" y="170" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">ViT-L / SigLIP</text>
+<text data-asset-key="e0034" x="394.0" y="189" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Spatial Tokens</text>
+<rect data-asset-key="e0035" x="492" y="118" width="152" height="112" rx="10" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.4"/>
+<rect data-asset-key="e0036" x="493" y="119" width="150" height="30" rx="9" fill="#E4DDF5" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0037" d="M 492 149 L 644 149" fill="none" stroke="#7F72AE" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0038" x="568.0" y="139" font-size="14" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">VLM Backbone</text>
+<text data-asset-key="e0039" x="568.0" y="170" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Cross-Modal Fusion</text>
+<text data-asset-key="e0040" x="568.0" y="189" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Causal Attention</text>
+<path data-asset-key="e0041" d="M 470 174 L 490 174" fill="none" stroke="#00869E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<rect data-asset-key="e0042" x="318" y="256" width="326" height="176" rx="10" fill="#F2FAFC" stroke="#00869E" stroke-width="1.6"/>
+<text data-asset-key="e0043" x="481" y="281" font-size="14" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Latent World Dynamics Predictor</text>
+<path data-asset-key="e0044" d="M 360 330 L 382 326" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0045" d="M 360 330 L 382 338" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0046" d="M 360 330 L 382 350" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0047" d="M 360 330 L 382 362" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0048" d="M 360 344 L 382 326" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0049" d="M 360 344 L 382 338" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0050" d="M 360 344 L 382 350" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0051" d="M 360 344 L 382 362" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0052" d="M 360 358 L 382 326" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0053" d="M 360 358 L 382 338" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0054" d="M 360 358 L 382 350" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0055" d="M 360 358 L 382 362" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0056" d="M 382 326 L 404 334" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0057" d="M 382 326 L 404 354" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0058" d="M 382 338 L 404 334" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0059" d="M 382 338 L 404 354" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0060" d="M 382 350 L 404 334" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0061" d="M 382 350 L 404 354" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0062" d="M 382 362 L 404 334" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0063" d="M 382 362 L 404 354" fill="none" stroke="#00869E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle data-asset-key="e0064" cx="360" cy="330" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0065" cx="360" cy="344" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0066" cx="360" cy="358" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0067" cx="382" cy="326" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0068" cx="382" cy="338" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0069" cx="382" cy="350" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0070" cx="382" cy="362" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0071" cx="404" cy="334" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<circle data-asset-key="e0072" cx="404" cy="354" r="4.2" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<rect data-asset-key="e0073" x="438" y="300" width="188" height="54" rx="10" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0074" x="532.0" y="324" font-size="12.5" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Next-State Forecast</text>
+<text data-asset-key="e0075" x="532.0" y="344" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">z(t+1:t+K) Rollout</text>
+<rect data-asset-key="e0076" x="438" y="364" width="188" height="54" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0077" x="532.0" y="388" font-size="12.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Physics Consistency</text>
+<text data-asset-key="e0078" x="532.0" y="408" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Contact &amp; Kinematics</text>
+<path data-asset-key="e0079" d="M 568 230 L 568 254" fill="none" stroke="#00869E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<rect data-asset-key="e0080" x="702" y="86" width="430" height="366" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0081" x="718" y="73" width="352.8" height="24" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.1"/>
+<text data-asset-key="e0082" x="894.4" y="89.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3. Flow-Matching Action Head &amp; Control</text>
+<rect data-asset-key="e0083" x="722" y="118" width="188" height="146" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<rect data-asset-key="e0084" x="723" y="119" width="186" height="30" rx="9" fill="#CBEBF2" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0085" d="M 722 149 L 910 149" fill="none" stroke="#00869E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0086" x="816.0" y="139" font-size="14" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Diffusion Action Head</text>
+<text data-asset-key="e0087" x="816.0" y="170" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Denoising Steps N=10</text>
+<text data-asset-key="e0088" x="816.0" y="189" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Action Chunk K=16</text>
+<text data-asset-key="e0089" x="816.0" y="208" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Velocity Field v(a, z)</text>
+<rect data-asset-key="e0090" x="932" y="118" width="180" height="146" rx="10" fill="#FDECE8" stroke="#E0583A" stroke-width="1.4"/>
+<rect data-asset-key="e0091" x="933" y="119" width="178" height="30" rx="9" fill="#FAD7CF" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0092" d="M 932 149 L 1112 149" fill="none" stroke="#E0583A" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0093" x="1022.0" y="139" font-size="14" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Safety Shield</text>
+<text data-asset-key="e0094" x="1022.0" y="170" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Torque / Joint Limits</text>
+<text data-asset-key="e0095" x="1022.0" y="189" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Collision Check</text>
+<text data-asset-key="e0096" x="1022.0" y="208" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Smooth Trajectory</text>
+<path data-asset-key="e0097" d="M 910 191 L 930 191" fill="none" stroke="#2C4A7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<rect data-asset-key="e0098" x="722" y="294" width="390" height="138" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.6"/>
+<rect data-asset-key="e0099" x="758" y="376" width="36" height="7" rx="3" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4"/>
+<path data-asset-key="e0100" d="M 772 376 L 766 358" fill="none" stroke="#2A9D78" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0101" d="M 766 358 L 786 348" fill="none" stroke="#2A9D78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0102" d="M 786 348 L 794 357" fill="none" stroke="#2A9D78" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle data-asset-key="e0103" cx="766" cy="358" r="4" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4"/>
+<circle data-asset-key="e0104" cx="786" cy="348" r="3.8" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0105" x="945" y="326" font-size="14.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Physical Manipulation Environment</text>
+<text data-asset-key="e0106" x="945" y="349" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real-Time 50 Hz Servo Control Loop</text>
+<rect data-asset-key="e0107" x="844" y="368" width="118" height="28" rx="14.0" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.3"/>
+<text data-asset-key="e0108" x="903.0" y="386.025" font-size="11.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Success Rate ↑</text>
+<rect data-asset-key="e0109" x="976" y="368" width="118" height="28" rx="14.0" fill="#FFFFFF" stroke="#00869E" stroke-width="1.3"/>
+<text data-asset-key="e0110" x="1035.0" y="386.025" font-size="11.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Latency 18 ms</text>
+<path data-asset-key="e0111" d="M 1022 264 L 1022 292" fill="none" stroke="#2A9D78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<path data-asset-key="e0112" d="M 260 165 L 316 165" fill="none" stroke="#2C4A7E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<path data-asset-key="e0113" d="M 260 274 L 296 274" fill="none" stroke="#7F72AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_7f72ae)"/>
+<path data-asset-key="e0114" d="M 260 384 L 316 384" fill="none" stroke="#B97317" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b97317)"/>
+<path data-asset-key="e0115" d="M 664 290 L 720 210" fill="none" stroke="#00869E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0116" d="M 917 432 L 917 492 L 144 492 L 144 454" fill="none" stroke="#2A9D78" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arr_2a9d78)"/>
+<rect data-asset-key="e0117" x="425" y="478" width="310" height="28" rx="14" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.2"/>
+<text data-asset-key="e0118" x="580" y="496.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Closed-Loop Visual &amp; Force Feedback (t + 1)</text>
+<rect data-asset-key="e0119" x="28" y="518" width="1104" height="28" rx="7" fill="#F7FAFD" stroke="#D8E2EE" stroke-width="1.0"/>
+<text data-asset-key="e0120" x="580" y="536.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Unified Evaluation:  LIBERO-Plus 7-Axis Robustness   |   Zero-Shot Sim-to-Real Transfer   |   Inference 50 Hz Action Chunking</text>
+</svg>

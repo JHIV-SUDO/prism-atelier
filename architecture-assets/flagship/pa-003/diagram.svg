@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 570" width="1160" height="570">
+<defs>
+  <marker id="arr_4f46e5" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4F46E5"/></marker>
+  <marker id="arr_00869e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00869E"/></marker>
+  <marker id="arr_2a9d78" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2A9D78"/></marker>
+  <marker id="arr_b97317" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B97317"/></marker>
+</defs>
+<rect x="0" y="0" width="1160" height="570" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="28" y="36" font-size="19" font-weight="700" fill="#0F172A" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Disaggregated LLM Inference Engine with PagedAttention &amp; Hetero-GPU Scheduling</text>
+<text data-asset-key="e0002" x="28" y="56" font-size="12" font-weight="normal" fill="#5B6B82" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">SLO-Aware Global Router, Prefill-Decode Pool Decoupling, RDMA KV-Cache Migration, and Tiered Memory Hierarchy</text>
+<rect data-asset-key="e0003" x="948" y="18" width="184" height="28" rx="14.0" fill="#EBEAFF" stroke="#4F46E5" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1040.0" y="36.025" font-size="11.5" font-weight="700" fill="#3730A3" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Systems · OSDI / ASPLOS</text>
+<rect data-asset-key="e0005" x="28" y="86" width="1104" height="102" rx="12" fill="#F8F9FE" stroke="#4F46E5" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="73" width="473.2" height="24" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="280.6" y="89.5" font-size="12" font-weight="700" fill="#3730A3" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">1. Control Plane: SLO-Aware Global Request Scheduler</text>
+<rect data-asset-key="e0008" x="48" y="112" width="232" height="62" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
+<text data-asset-key="e0009" x="164.0" y="136" font-size="12.5" font-weight="700" fill="#3730A3" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Incoming Prompt Stream</text>
+<text data-asset-key="e0010" x="164.0" y="156" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Batch Arrivals + Priority SLO</text>
+<rect data-asset-key="e0011" x="322" y="112" width="276" height="62" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0012" x="460.0" y="136" font-size="12.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Radix Prefix-Cache Matcher</text>
+<text data-asset-key="e0013" x="460.0" y="156" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Shared System Prompt Reuse ↑</text>
+<rect data-asset-key="e0014" x="640" y="112" width="240" height="62" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0015" x="760.0" y="136" font-size="12.5" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Latency Predictor (TTFT / TPOT)</text>
+<text data-asset-key="e0016" x="760.0" y="156" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Compute vs Memory-Bound Split</text>
+<rect data-asset-key="e0017" x="920" y="112" width="192" height="62" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0018" x="1016.0" y="136" font-size="12.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Elastic Auto-Scaler</text>
+<text data-asset-key="e0019" x="1016.0" y="156" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">P:D Ratio Rebalancing</text>
+<path data-asset-key="e0020" d="M 280 143 L 320 143" fill="none" stroke="#4F46E5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_4f46e5)"/>
+<path data-asset-key="e0021" d="M 598 143 L 638 143" fill="none" stroke="#00869E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0022" d="M 880 143 L 918 143" fill="none" stroke="#2A9D78" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<rect data-asset-key="e0023" x="28" y="222" width="434" height="214" rx="12" fill="#F4FBFD" stroke="#00869E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0024" x="44" y="209" width="292.59999999999997" height="24" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.1"/>
+<text data-asset-key="e0025" x="190.29999999999998" y="225.5" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2A. Prefill Pool (Compute GPUs)</text>
+<rect data-asset-key="e0026" x="46" y="250" width="190" height="78" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0027" x="141.0" y="274" font-size="12.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Chunked Prefill Engine</text>
+<text data-asset-key="e0028" x="141.0" y="294" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">FlashAttention-3 GEMM</text>
+<text data-asset-key="e0029" x="141.0" y="312" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Tensor Parallel TP=4</text>
+<rect data-asset-key="e0030" x="254" y="250" width="190" height="78" rx="10" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0031" x="349.0" y="274" font-size="12.5" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">KV Block Allocator</text>
+<text data-asset-key="e0032" x="349.0" y="294" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Logical -&gt; Physical Map</text>
+<text data-asset-key="e0033" x="349.0" y="312" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zero Waste &lt; 4%</text>
+<rect data-asset-key="e0034" x="46" y="342" width="398" height="80" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.3"/>
+<text data-asset-key="e0035" x="245.0" y="360" font-size="11" font-weight="700" fill="#3730A3" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Prefill HBM3E Paged KV-Cache (Write-Once)</text>
+<rect data-asset-key="e0036" x="60.0" y="368.0" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0037" x="106.75" y="368.0" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0038" x="153.5" y="368.0" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0039" x="200.25" y="368.0" width="42.75" height="18.5" rx="3" fill="#FDE68A" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0040" x="247.0" y="368.0" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0041" x="293.75" y="368.0" width="42.75" height="18.5" rx="3" fill="#BAE6FD" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0042" x="340.5" y="368.0" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0043" x="387.25" y="368.0" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0044" x="60.0" y="391.5" width="42.75" height="18.5" rx="3" fill="#FDE68A" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0045" x="106.75" y="391.5" width="42.75" height="18.5" rx="3" fill="#BAE6FD" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0046" x="153.5" y="391.5" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0047" x="200.25" y="391.5" width="42.75" height="18.5" rx="3" fill="#E2E8F0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0048" x="247.0" y="391.5" width="42.75" height="18.5" rx="3" fill="#FDE68A" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0049" x="293.75" y="391.5" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0050" x="340.5" y="391.5" width="42.75" height="18.5" rx="3" fill="#BAE6FD" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0051" x="387.25" y="391.5" width="42.75" height="18.5" rx="3" fill="#E2E8F0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0052" x="486" y="266" width="188" height="134" rx="12" fill="#FEF6E7" stroke="#B97317" stroke-width="1.7"/>
+<text data-asset-key="e0053" x="580" y="294" font-size="13.5" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">KV-Cache Transfer</text>
+<text data-asset-key="e0054" x="580" y="316" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">GPUDirect RDMA / NVLink</text>
+<text data-asset-key="e0055" x="580" y="336" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Layer-Wise Async Overlap</text>
+<rect data-asset-key="e0056" x="512" y="354" width="136" height="30" rx="15.0" fill="#FFFFFF" stroke="#B97317" stroke-width="1.3"/>
+<text data-asset-key="e0057" x="580.0" y="372.85" font-size="11" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">400 Gbps · Zero-Copy</text>
+<rect data-asset-key="e0058" x="698" y="222" width="434" height="214" rx="12" fill="#F3FBF8" stroke="#2A9D78" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0059" x="714" y="209" width="301.2" height="24" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.1"/>
+<text data-asset-key="e0060" x="864.6" y="225.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2B. Decode Pool (Bandwidth GPUs)</text>
+<rect data-asset-key="e0061" x="716" y="250" width="190" height="78" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0062" x="811.0" y="274" font-size="12.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Continuous Batching</text>
+<text data-asset-key="e0063" x="811.0" y="294" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Iteration-Level Sched.</text>
+<text data-asset-key="e0064" x="811.0" y="312" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Token Streaming Out</text>
+<rect data-asset-key="e0065" x="924" y="250" width="190" height="78" rx="10" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0066" x="1019.0" y="274" font-size="12.5" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Speculative Decoding</text>
+<text data-asset-key="e0067" x="1019.0" y="294" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Draft + Target Verify</text>
+<text data-asset-key="e0068" x="1019.0" y="312" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Throughput ↑ 2.4x</text>
+<rect data-asset-key="e0069" x="716" y="342" width="398" height="80" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.3"/>
+<text data-asset-key="e0070" x="915.0" y="360" font-size="11" font-weight="700" fill="#3730A3" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Decode Shared Prefix &amp; Active KV Blocks</text>
+<rect data-asset-key="e0071" x="730.0" y="368.0" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0072" x="776.75" y="368.0" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0073" x="823.5" y="368.0" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0074" x="870.25" y="368.0" width="42.75" height="18.5" rx="3" fill="#FDE68A" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0075" x="917.0" y="368.0" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0076" x="963.75" y="368.0" width="42.75" height="18.5" rx="3" fill="#BAE6FD" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0077" x="1010.5" y="368.0" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0078" x="1057.25" y="368.0" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0079" x="730.0" y="391.5" width="42.75" height="18.5" rx="3" fill="#FDE68A" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0080" x="776.75" y="391.5" width="42.75" height="18.5" rx="3" fill="#BAE6FD" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0081" x="823.5" y="391.5" width="42.75" height="18.5" rx="3" fill="#C7D2FE" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0082" x="870.25" y="391.5" width="42.75" height="18.5" rx="3" fill="#E2E8F0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0083" x="917.0" y="391.5" width="42.75" height="18.5" rx="3" fill="#FDE68A" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0084" x="963.75" y="391.5" width="42.75" height="18.5" rx="3" fill="#A7F3D0" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0085" x="1010.5" y="391.5" width="42.75" height="18.5" rx="3" fill="#BAE6FD" stroke="#64748B" stroke-width="0.7"/>
+<rect data-asset-key="e0086" x="1057.25" y="391.5" width="42.75" height="18.5" rx="3" fill="#E2E8F0" stroke="#64748B" stroke-width="0.7"/>
+<path data-asset-key="e0087" d="M 462 332 L 484 332" fill="none" stroke="#B97317" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b97317)"/>
+<path data-asset-key="e0088" d="M 674 332 L 696 332" fill="none" stroke="#2A9D78" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<path data-asset-key="e0089" d="M 398 188 L 398 220" fill="none" stroke="#00869E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0090" d="M 1062 188 L 1062 220" fill="none" stroke="#2A9D78" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<rect data-asset-key="e0091" x="28" y="462" width="1104" height="88" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.4"/>
+<text data-asset-key="e0092" x="580" y="485" font-size="13" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3. Tiered Memory &amp; Prefix-Cache Hierarchy (Unified Virtual Block Pool)</text>
+<rect data-asset-key="e0093" x="46" y="497" width="254" height="42" rx="7" fill="#EBEAFF" stroke="#4F46E5" stroke-width="1.2"/>
+<text data-asset-key="e0094" x="173" y="514" font-size="12" font-weight="700" fill="#3730A3" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Tier 0: GPU HBM3E</text>
+<text data-asset-key="e0095" x="173" y="531" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3.35 TB/s · Active KV</text>
+<rect data-asset-key="e0096" x="316" y="497" width="254" height="42" rx="7" fill="#E0F4F8" stroke="#00869E" stroke-width="1.2"/>
+<text data-asset-key="e0097" x="443" y="514" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Tier 1: Host PCIe DRAM</text>
+<text data-asset-key="e0098" x="443" y="531" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Warm Context Offload</text>
+<rect data-asset-key="e0099" x="586" y="497" width="254" height="42" rx="7" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.2"/>
+<text data-asset-key="e0100" x="713" y="514" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Tier 2: NVMe SSD Array</text>
+<text data-asset-key="e0101" x="713" y="531" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Persistent Prefix Store</text>
+<rect data-asset-key="e0102" x="856" y="497" width="254" height="42" rx="7" fill="#FDECE8" stroke="#E0583A" stroke-width="1.2"/>
+<text data-asset-key="e0103" x="983" y="514" font-size="12" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Telemetry &amp; SLO Audit</text>
+<text data-asset-key="e0104" x="983" y="531" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">P99 TTFT ↓ 46% · Goodput ↑</text>
+<path data-asset-key="e0105" d="M 245 436 L 245 460" fill="none" stroke="#4F46E5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_4f46e5)" marker-start="url(#arr_4f46e5)"/>
+<path data-asset-key="e0106" d="M 915 436 L 915 460" fill="none" stroke="#2A9D78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)" marker-start="url(#arr_2a9d78)"/>
+</svg>

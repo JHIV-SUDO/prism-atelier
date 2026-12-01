@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 560" width="1140" height="560">
+<defs>
+  <marker id="arr_1f7a63" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1F7A63"/></marker>
+  <marker id="arr_2c4a7e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2C4A7E"/></marker>
+  <marker id="arr_7f72ae" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7F72AE"/></marker>
+  <marker id="arr_e0583a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E0583A"/></marker>
+</defs>
+<rect x="0" y="0" width="1140" height="560" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="28" y="36" font-size="19" font-weight="700" fill="#1B2D26" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">GraphRAG: Hybrid Knowledge-Graph Retrieval &amp; Citation-Verified Generation</text>
+<text data-asset-key="e0002" x="28" y="56" font-size="12.5" font-weight="normal" fill="#526C61" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">Dual Dense-Subgraph Indexing, Multi-Hop Evidence Reranking, and Claim-Level Hallucination Audit</text>
+<rect data-asset-key="e0003" x="944" y="18" width="168" height="28" rx="14.0" fill="#E2F4EE" stroke="#1F7A63" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1028.0" y="36.2" font-size="12" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">CS · ACL Botanical</text>
+<rect data-asset-key="e0005" x="28" y="88" width="250" height="434" rx="12" fill="#F6FAF7" stroke="#1F7A63" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="75" width="222" height="24" rx="12" fill="#FFFFFF" stroke="#1F7A63" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="155.0" y="91.5" font-size="12" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">1. Offline Knowledge Base</text>
+<rect data-asset-key="e0008" x="46" y="120" width="214" height="96" rx="10" fill="#FFFFFF" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0009" x="153.0" y="144" font-size="14" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Scientific Corpus</text>
+<text data-asset-key="e0010" x="153.0" y="164.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Papers, Tables &amp; Logs</text>
+<text data-asset-key="e0011" x="153.0" y="182.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Semantic Chunking</text>
+<rect data-asset-key="e0012" x="46" y="236" width="214" height="120" rx="10" fill="#E2F4EE" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0013" x="153.0" y="260" font-size="14" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Entity-Relation Graph</text>
+<text data-asset-key="e0014" x="153.0" y="280.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Triple Extraction (h, r, t)</text>
+<text data-asset-key="e0015" x="153.0" y="298.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Community Summaries</text>
+<text data-asset-key="e0016" x="153.0" y="317.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Multi-Hop Subgraphs</text>
+<rect data-asset-key="e0017" x="46" y="378" width="214" height="122" rx="10" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0018" x="153.0" y="402" font-size="14" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Dense Vector Index</text>
+<text data-asset-key="e0019" x="153.0" y="422.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">BGE / E5 Embeddings</text>
+<text data-asset-key="e0020" x="153.0" y="440.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">BM25 Lexical Hybrid</text>
+<text data-asset-key="e0021" x="153.0" y="459.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Fast ANN Search</text>
+<path data-asset-key="e0022" d="M 153 216 L 153 234" fill="none" stroke="#1F7A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f7a63)"/>
+<path data-asset-key="e0023" d="M 153 356 L 153 376" fill="none" stroke="#2C4A7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<rect data-asset-key="e0024" x="314" y="88" width="384" height="434" rx="12" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0025" x="330" y="75" width="275.4" height="24" rx="12" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.1"/>
+<text data-asset-key="e0026" x="467.7" y="91.5" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2. Hybrid Multi-Hop Retrieval</text>
+<rect data-asset-key="e0027" x="334" y="120" width="344" height="74" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0028" x="506.0" y="144" font-size="12.5" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Query Decomposition &amp; Entity Linking</text>
+<text data-asset-key="e0029" x="506.0" y="164" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Split Complex Question into Atomic Sub-Queries</text>
+<rect data-asset-key="e0030" x="334" y="216" width="162" height="108" rx="10" fill="#E2F4EE" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0031" x="415.0" y="240" font-size="13" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Graph Walk</text>
+<text data-asset-key="e0032" x="415.0" y="260" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2-Hop Ego Subgraph</text>
+<text data-asset-key="e0033" x="415.0" y="278" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Path Scoring</text>
+<text data-asset-key="e0034" x="415.0" y="296" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Global Context</text>
+<rect data-asset-key="e0035" x="516" y="216" width="162" height="108" rx="10" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0036" x="597.0" y="240" font-size="13" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Vector Recall</text>
+<text data-asset-key="e0037" x="597.0" y="260" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Top-50 Passages</text>
+<text data-asset-key="e0038" x="597.0" y="278" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Metadata Filter</text>
+<text data-asset-key="e0039" x="597.0" y="296" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Reciprocal Fusion</text>
+<rect data-asset-key="e0040" x="334" y="366" width="344" height="134" rx="10" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.4"/>
+<rect data-asset-key="e0041" x="335" y="367" width="342" height="30" rx="9" fill="#E4DDF5" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0042" d="M 334 397 L 678 397" fill="none" stroke="#7F72AE" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0043" x="506.0" y="387" font-size="14" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Cross-Encoder Reranker &amp; Context Pack</text>
+<text data-asset-key="e0044" x="506.0" y="418.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Deduplicate &amp; Score Evidence Relevance</text>
+<text data-asset-key="e0045" x="506.0" y="436.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Bind Exact Provenance IDs [Doc#Line]</text>
+<text data-asset-key="e0046" x="506.0" y="455.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Token Budget Compression</text>
+<path data-asset-key="e0047" d="M 415 194 L 415 214" fill="none" stroke="#1F7A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f7a63)"/>
+<path data-asset-key="e0048" d="M 597 194 L 597 214" fill="none" stroke="#2C4A7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<path data-asset-key="e0049" d="M 415 324 L 415 364" fill="none" stroke="#7F72AE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_7f72ae)"/>
+<path data-asset-key="e0050" d="M 597 324 L 597 364" fill="none" stroke="#7F72AE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_7f72ae)"/>
+<rect data-asset-key="e0051" x="734" y="88" width="378" height="434" rx="12" fill="#FFFFFF" stroke="#B97317" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0052" x="750" y="75" width="284.0" height="24" rx="12" fill="#FFFFFF" stroke="#B97317" stroke-width="1.1"/>
+<text data-asset-key="e0053" x="892.0" y="91.5" font-size="12" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3. Grounded Generation &amp; Audit</text>
+<rect data-asset-key="e0054" x="754" y="124" width="338" height="108" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0055" x="923.0" y="148" font-size="14" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Citation-Constrained LLM</text>
+<text data-asset-key="e0056" x="923.0" y="168.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Generate Structured Answer</text>
+<text data-asset-key="e0057" x="923.0" y="186.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Inline Evidence Anchors [1][2]</text>
+<rect data-asset-key="e0058" x="754" y="258" width="338" height="114" rx="10" fill="#FDECE8" stroke="#E0583A" stroke-width="1.4"/>
+<text data-asset-key="e0059" x="923.0" y="282" font-size="14" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Claim-Level NLI Auditor</text>
+<text data-asset-key="e0060" x="923.0" y="302.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Verify Each Claim Against Context</text>
+<text data-asset-key="e0061" x="923.0" y="320.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Flag Unsupported / Contradicted Spans</text>
+<rect data-asset-key="e0062" x="754" y="398" width="338" height="102" rx="10" fill="#E2F4EE" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0063" x="923.0" y="422" font-size="14" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Verified Traceable Answer</text>
+<text data-asset-key="e0064" x="923.0" y="442.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Hallucination Rate ↓ · Faithfulness ↑</text>
+<text data-asset-key="e0065" x="923.0" y="460.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Clickable Primary Citations</text>
+<path data-asset-key="e0066" d="M 923 232 L 923 256" fill="none" stroke="#E0583A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_e0583a)"/>
+<path data-asset-key="e0067" d="M 923 372 L 923 396" fill="none" stroke="#1F7A63" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f7a63)"/>
+<path data-asset-key="e0068" d="M 278 276 L 332 276" fill="none" stroke="#1F7A63" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f7a63)"/>
+<path data-asset-key="e0069" d="M 278 440 L 296 440 L 296 344 L 548 344 L 548 326" fill="none" stroke="#2C4A7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3" marker-end="url(#arr_2c4a7e)"/>
+<path data-asset-key="e0070" d="M 678 432 L 716 432 L 716 178 L 752 178" fill="none" stroke="#7F72AE" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_7f72ae)"/>
+<path data-asset-key="e0071" d="M 754 314 L 728 314 L 728 156 L 680 156" fill="none" stroke="#E0583A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#arr_e0583a)"/>
+</svg>

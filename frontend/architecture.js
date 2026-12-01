@@ -9,7 +9,7 @@
   }
   const assets = data.assets, byCode = new Map(assets.map(a => [a.code, a]));
   const families = {
-    'composite': '组合总览', 'comparison': '方案对照', 'layered': '分层结构', 'deployment': '部署拓扑',
+    'composite': '组合总览', 'comparison': '方案对照', 'layered': '分层结构', 'layered-stack': '软硬分层', 'deployment': '部署拓扑',
     'hierarchical-control': '层级控制', 'control-loop': '反馈闭环', 'pipeline': '串行流水线', 'matrix': '矩阵组织',
     'parallel-fusion': '并行与融合', 'offline-online': '离线与在线', 'artifact-pipeline': '阶段与产物',
     'control-data': '控制与数据', 'network': '网络关系', 'hub-spoke': '中心与分支', 'host-device': '主机与设备'
@@ -18,7 +18,7 @@
   const kindName = k => k === 'code' ? '代码构图' : '矢量编辑';
   const escape = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const url = path => base + String(path || '').split('/').map(encodeURIComponent).join('/');
-  const state = { family: '', query: '', kind: '', sort: 'number', page: 1, favorites: false };
+  const state = { family: '', domain: '', flagship: false, query: '', kind: '', sort: 'featured', page: 1, favorites: false };
   const pageSize = 24;
   const isHttp = location.protocol !== 'file:';
   let favorites = new Set(), current = null, returnFocus = null;
@@ -29,18 +29,30 @@
   const list = (title, items, ordered = false) => !items?.length ? '' : `<h3>${escape(title)}</h3><${ordered ? 'ol' : 'ul'}>${items.map(x => `<li>${escape(x)}</li>`).join('')}</${ordered ? 'ol' : 'ul'}>`;
   const paragraph = (title, text) => text ? `<h3>${escape(title)}</h3><p>${escape(text)}</p>` : '';
 
+  const domainMatcher = {
+    '具身智能': a => a.domain ? a.domain === '具身智能' : /具身|机器人|vla|humanoid|bimanual|embodied|vln|sim2real/i.test(searchIndex.get(a.code)),
+    '自动控制原理': a => a.domain ? a.domain === '自动控制原理' : /控制环|反馈闭环|control-loop|controller|pid|lqr|mpc|cbf|滑模|观测器/i.test(searchIndex.get(a.code)),
+    '计算机': a => a.domain ? a.domain === '计算机' : /调度|缓存|gpu|网络|分布式|系统|内存|推理|联邦|graphrag|agent|dit|compiler|memory|network/i.test(searchIndex.get(a.code)),
+  };
+
   function filtered() {
     let out = assets.filter(a =>
       (!state.family || a.family === state.family) &&
+      (!state.flagship || !!a.flagship) &&
+      (!state.domain || (domainMatcher[state.domain] ? domainMatcher[state.domain](a) : a.domain === state.domain)) &&
       (!state.kind || a.kind === state.kind) &&
       (!state.favorites || favorites.has(a.code)) &&
       state.query.trim().toLocaleLowerCase().split(/\s+/).every(q => searchIndex.get(a.code).includes(q))
     );
-    out.sort((a, b) => state.sort === 'name'
-      ? a.title.localeCompare(b.title, 'zh')
-      : state.sort === 'newest'
-        ? b.code.localeCompare(a.code)
-        : a.code.localeCompare(b.code));
+    out.sort((a, b) => {
+      if (state.sort === 'name') return a.title.localeCompare(b.title, 'zh');
+      if (state.sort === 'newest') return b.code.localeCompare(a.code);
+      if (state.sort === 'featured') {
+        const fa = a.flagship ? 0 : 1, fb = b.flagship ? 0 : 1;
+        if (fa !== fb) return fa - fb;
+      }
+      return a.code.localeCompare(b.code);
+    });
     return out;
   }
 
@@ -55,24 +67,30 @@
     $('favorite-count').textContent = favorites.size;
     $('favorites-tab').classList.toggle('active', state.favorites);
     $('favorites-tab').setAttribute('aria-pressed', String(state.favorites));
-    $('result-title').textContent = state.favorites ? '我的架构收藏' : state.family ? familyName(state.family) : '全部架构图';
+    $('result-title').textContent = state.favorites ? '我的架构收藏' : state.flagship ? '✦ 精选旗舰架构图' : state.domain ? `${state.domain} 方向架构图` : state.family ? familyName(state.family) : '全部架构图';
     $('result-count').textContent = `${matches.length} 套`;
-    const hasFilter = !!(state.family || state.kind || state.query || state.favorites);
+    const hasFilter = !!(state.family || state.domain || state.flagship || state.kind || state.query || state.favorites);
     $('reset').hidden = !hasFilter;
     $('clear-search').hidden = !state.query;
     $('active-query').hidden = !hasFilter;
-    $('active-query').textContent = [state.query && `关键词：${state.query}`, state.family && familyName(state.family), state.kind && kindName(state.kind), state.favorites && '已收藏'].filter(Boolean).join(' / ');
+    $('active-query').textContent = [state.flagship && '✦ 精选旗舰', state.domain && `方向：${state.domain}`, state.query && `关键词：${state.query}`, state.family && familyName(state.family), state.kind && kindName(state.kind), state.favorites && '已收藏'].filter(Boolean).join(' / ');
     document.querySelectorAll('[data-family]').forEach(b => {
-      const active = b.dataset.family === state.family;
+      const active = b.dataset.family === state.family && !state.flagship && !state.domain;
       b.classList.toggle('active', active);
       b.setAttribute('aria-pressed', String(active));
     });
     document.querySelectorAll('[data-scenario]').forEach(b => {
-      b.classList.toggle('active', b.dataset.scenario === state.family);
+      b.classList.toggle('active', !state.flagship && !state.domain && b.dataset.scenario === state.family);
+    });
+    document.querySelectorAll('[data-flagship]').forEach(b => {
+      b.classList.toggle('active', state.flagship);
+    });
+    document.querySelectorAll('[data-domain]').forEach(b => {
+      b.classList.toggle('active', state.domain === b.dataset.domain);
     });
     $('gallery').innerHTML = matches.slice((state.page - 1) * pageSize, state.page * pageSize).map(a => `
-      <article class="chart-card">
-        <span class="card-number">${escape(a.code)}</span>
+      <article class="chart-card${a.flagship ? ' is-flagship' : ''}">
+        <span class="card-number${a.flagship ? ' flagship-code' : ''}">${a.flagship ? '✦ ' : ''}${escape(a.code)}</span>
         ${favoriteButton(a.code)}
         <button class="card-open" data-open="${escape(a.code)}" aria-label="查看 ${escape(a.code)} ${escape(a.title)}">
           <div class="card-preview"><img loading="lazy" src="${escape(url(a.preview))}" alt="${escape(a.title)}"></div>
@@ -80,8 +98,9 @@
             <h3>${escape(a.title)}</h3>
             <p class="card-purpose">${escape(a.guide?.summary)}</p>
             <div class="card-bottom">
+              ${a.domain ? `<span class="tag domain-tag">${escape(a.domain)}</span>` : ''}
               <span class="tag">${escape(familyName(a.family))}</span>
-              <span class="tag">${kindName(a.kind)}</span>
+              ${!a.domain ? `<span class="tag">${kindName(a.kind)}</span>` : ''}
               <span class="card-arrow" aria-hidden="true">↗</span>
             </div>
           </div>
@@ -95,7 +114,7 @@
   }
 
   function reset() {
-    Object.assign(state, { family: '', query: '', kind: '', page: 1, favorites: false });
+    Object.assign(state, { family: '', domain: '', flagship: false, query: '', kind: '', page: 1, favorites: false });
     $('search').value = '';
     $('kind').value = '';
     render();
@@ -229,9 +248,13 @@
     const open = e.target.closest('[data-open]');
     if (open) { showDetail(open.dataset.open); return; }
     const family = e.target.closest('[data-family]');
-    if (family) { state.family = family.dataset.family; state.page = 1; render(); return; }
+    if (family) { state.family = family.dataset.family; state.flagship = false; state.domain = ''; state.page = 1; render(); return; }
     const scenario = e.target.closest('[data-scenario]');
-    if (scenario) { state.family = scenario.dataset.scenario; state.page = 1; render(); return; }
+    if (scenario) { state.family = scenario.dataset.scenario; state.flagship = false; state.domain = ''; state.page = 1; render(); return; }
+    const flagshipBtn = e.target.closest('[data-flagship]');
+    if (flagshipBtn) { state.flagship = !state.flagship; if (state.flagship) { state.family = ''; state.domain = ''; } state.page = 1; render(); return; }
+    const domainBtn = e.target.closest('[data-domain]');
+    if (domainBtn) { const d = domainBtn.dataset.domain; state.domain = state.domain === d ? '' : d; state.flagship = false; state.family = ''; state.page = 1; render(); return; }
     const page = e.target.closest('[data-page]');
     if (page && !page.disabled) { state.page = Number(page.dataset.page); render(); $('gallery').scrollIntoView({ block: 'start' }); return; }
     const query = e.target.closest('[data-query]');

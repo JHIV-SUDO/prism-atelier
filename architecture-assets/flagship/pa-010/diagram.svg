@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560">
+<defs>
+  <marker id="arr_b97317" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B97317"/></marker>
+  <marker id="arr_1f7a63" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1F7A63"/></marker>
+  <marker id="arr_2c4a7e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2C4A7E"/></marker>
+  <marker id="arr_00869e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00869E"/></marker>
+</defs>
+<rect x="0" y="0" width="1160" height="560" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="28" y="36" font-size="19" font-weight="700" fill="#1B2D26" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Open-Vocabulary Embodied Navigation via Dynamic 3D Semantic Scene Graphs</text>
+<text data-asset-key="e0002" x="28" y="56" font-size="12" font-weight="normal" fill="#526C61" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">Real-Time RGB-D SLAM, Hierarchical Room-Object-Affordance Graph, VLM Frontier Reasoning, and Local NMPC</text>
+<rect data-asset-key="e0003" x="946" y="18" width="186" height="28" rx="14.0" fill="#E2F4EE" stroke="#1F7A63" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1039.0" y="36.2" font-size="12" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Embodied · CVPR / VLN</text>
+<rect data-asset-key="e0005" x="28" y="86" width="366" height="386" rx="12" fill="#F6FAF7" stroke="#1F7A63" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="73" width="318.4" height="24" rx="12" fill="#FFFFFF" stroke="#1F7A63" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="203.2" y="89.5" font-size="12" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">1. Dynamic 3D Semantic Scene Graph</text>
+<text data-asset-key="e0008" x="50" y="128" font-size="11" font-weight="700" fill="#526C61" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Rooms</text>
+<rect data-asset-key="e0009" x="116" y="110" width="108" height="32" rx="16.0" fill="#E0F4F8" stroke="#00869E" stroke-width="1.3"/>
+<text data-asset-key="e0010" x="170.0" y="130.2" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Kitchen</text>
+<rect data-asset-key="e0011" x="256" y="110" width="118" height="32" rx="16.0" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.3"/>
+<text data-asset-key="e0012" x="315.0" y="130.2" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Living Room</text>
+<path data-asset-key="e0013" d="M 224 126 L 254 126" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 2"/>
+<text data-asset-key="e0014" x="50" y="212" font-size="11" font-weight="700" fill="#526C61" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zones</text>
+<rect data-asset-key="e0015" x="108" y="190" width="82" height="34" rx="8" fill="#EAF7F2" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0016" x="149" y="211" font-size="11.5" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Counter</text>
+<rect data-asset-key="e0017" x="206" y="190" width="72" height="34" rx="8" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0018" x="242" y="211" font-size="11.5" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Table</text>
+<rect data-asset-key="e0019" x="294" y="190" width="82" height="34" rx="8" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.4"/>
+<text data-asset-key="e0020" x="335" y="211" font-size="11.5" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Cabinet</text>
+<path data-asset-key="e0021" d="M 162 142 L 149 188" fill="none" stroke="#1F7A63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0022" d="M 180 142 L 240 188" fill="none" stroke="#B97317" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0023" d="M 316 142 L 335 188" fill="none" stroke="#7F72AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0024" d="M 302 142 L 248 188" fill="none" stroke="#2C4A7E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2"/>
+<text data-asset-key="e0025" x="50" y="294" font-size="11" font-weight="700" fill="#526C61" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Objects</text>
+<circle data-asset-key="e0026" cx="126" cy="290" r="24" fill="#E0F4F8" stroke="#00869E" stroke-width="1.5"/>
+<text data-asset-key="e0027" x="126" y="294" font-size="10.5" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Mug</text>
+<circle data-asset-key="e0028" cx="194" cy="290" r="24" fill="#EAF7F2" stroke="#1F7A63" stroke-width="1.5"/>
+<text data-asset-key="e0029" x="194" y="294" font-size="10.5" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Kettle</text>
+<circle data-asset-key="e0030" cx="262" cy="290" r="24" fill="#FDECE8" stroke="#E0583A" stroke-width="1.5"/>
+<text data-asset-key="e0031" x="262" y="294" font-size="10.5" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Apple</text>
+<circle data-asset-key="e0032" cx="335" cy="290" r="24" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.5"/>
+<text data-asset-key="e0033" x="335" y="294" font-size="10.5" font-weight="700" fill="#1E293B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Door</text>
+<path data-asset-key="e0034" d="M 142 224 L 128 265" fill="none" stroke="#00869E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0035" d="M 160 224 L 186 266" fill="none" stroke="#1F7A63" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0036" d="M 242 224 L 258 266" fill="none" stroke="#E0583A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0037" d="M 335 224 L 335 265" fill="none" stroke="#7F72AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect data-asset-key="e0038" x="48" y="344" width="326" height="108" rx="10" fill="#FFFFFF" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0039" x="211.0" y="368" font-size="12.5" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Incremental RGB-D SLAM &amp; CLIP Fusion</text>
+<text data-asset-key="e0040" x="211.0" y="388" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Instance Segmentation (SAM2) + 3D Bounding Box</text>
+<text data-asset-key="e0041" x="211.0" y="406" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Open-Vocabulary Visual Features Attached to Nodes</text>
+<text data-asset-key="e0042" x="211.0" y="424" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Incremental Loop-Closure &amp; Dynamic Object Update</text>
+<rect data-asset-key="e0043" x="430" y="86" width="336" height="386" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0044" x="446" y="73" width="308" height="24" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.1"/>
+<text data-asset-key="e0045" x="600.0" y="89.5" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2. VLM Goal Grounding &amp; Frontier Scoring</text>
+<rect data-asset-key="e0046" x="450" y="118" width="296" height="86" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0047" x="598.0" y="142" font-size="12.5" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Natural Language Instruction</text>
+<text data-asset-key="e0048" x="598.0" y="162" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">&quot;Bring the red mug near the kettle&quot;</text>
+<text data-asset-key="e0049" x="598.0" y="180" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Parsed Target + Spatial Relations</text>
+<rect data-asset-key="e0050" x="450" y="224" width="296" height="106" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<rect data-asset-key="e0051" x="451" y="225" width="294" height="30" rx="9" fill="#CBEBF2" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0052" d="M 450 255 L 746 255" fill="none" stroke="#00869E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0053" x="598.0" y="245" font-size="12.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Graph-Conditioned VLM Reasoner</text>
+<text data-asset-key="e0054" x="598.0" y="276" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Subgraph Retrieval + CoT Grounding</text>
+<text data-asset-key="e0055" x="598.0" y="294" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Scores Candidate Rooms &amp; Frontiers</text>
+<text data-asset-key="e0056" x="598.0" y="312" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zero-Shot Unseen Category Recall ↑</text>
+<rect data-asset-key="e0057" x="450" y="350" width="296" height="102" rx="10" fill="#EAF7F2" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0058" x="598.0" y="374" font-size="12.5" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Semantic Frontier Value Map</text>
+<text data-asset-key="e0059" x="598.0" y="394" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2D/3D Traversable Costmap + IG Score</text>
+<text data-asset-key="e0060" x="598.0" y="412" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Select Next Waypoint g* or Grasp Target</text>
+<path data-asset-key="e0061" d="M 598 204 L 598 222" fill="none" stroke="#B97317" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b97317)"/>
+<path data-asset-key="e0062" d="M 598 330 L 598 348" fill="none" stroke="#1F7A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f7a63)"/>
+<rect data-asset-key="e0063" x="802" y="86" width="330" height="386" rx="12" fill="#F7FAFD" stroke="#2C4A7E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0064" x="818" y="73" width="302" height="24" rx="12" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.1"/>
+<text data-asset-key="e0065" x="969.0" y="89.5" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3. Global-Local Navigation &amp; Actuation</text>
+<rect data-asset-key="e0066" x="822" y="120" width="290" height="96" rx="10" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0067" x="967.0" y="144" font-size="12.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Topological Global Planner</text>
+<text data-asset-key="e0068" x="967.0" y="164" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">A* over Navigable Room Graph</text>
+<text data-asset-key="e0069" x="967.0" y="182" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Long-Horizon Corridor Waypoints</text>
+<rect data-asset-key="e0070" x="822" y="238" width="290" height="104" rx="10" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0071" x="967.0" y="262" font-size="12.5" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Local NMPC Obstacle Avoidance</text>
+<text data-asset-key="e0072" x="967.0" y="282" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Dynamic Pedestrian &amp; Clutter Safety</text>
+<text data-asset-key="e0073" x="967.0" y="300" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Smooth Non-Holonomic Vel (v, w)</text>
+<rect data-asset-key="e0074" x="822" y="364" width="290" height="88" rx="10" fill="#EAF7F2" stroke="#1F7A63" stroke-width="1.4"/>
+<text data-asset-key="e0075" x="967.0" y="388" font-size="12.5" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Mobile Manipulator Execution</text>
+<text data-asset-key="e0076" x="967.0" y="408" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">SPL ↑ 14.2% · SR ↑ 18.6% on HM3D</text>
+<text data-asset-key="e0077" x="967.0" y="426" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real-Time 20 Hz Onboard Jetson</text>
+<path data-asset-key="e0078" d="M 967 216 L 967 236" fill="none" stroke="#2C4A7E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<path data-asset-key="e0079" d="M 967 342 L 967 362" fill="none" stroke="#1F7A63" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f7a63)"/>
+<path data-asset-key="e0080" d="M 394 276 L 448 276" fill="none" stroke="#1F7A63" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_1f7a63)"/>
+<path data-asset-key="e0081" d="M 746 400 L 820 174" fill="none" stroke="#00869E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0082" d="M 967 452 L 967 512 L 211 512 L 211 474" fill="none" stroke="#1F7A63" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arr_1f7a63)"/>
+<rect data-asset-key="e0083" x="412" y="498" width="356" height="28" rx="14" fill="#FFFFFF" stroke="#1F7A63" stroke-width="1.2"/>
+<text data-asset-key="e0084" x="590" y="516.5" font-size="11.5" font-weight="700" fill="#155C4A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Active Exploration -&gt; New RGB-D Keyframes &amp; Pose Update</text>
+</svg>

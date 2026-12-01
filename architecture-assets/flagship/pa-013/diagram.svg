@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560">
+<defs>
+  <marker id="arr_2a9d78" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2A9D78"/></marker>
+  <marker id="arr_00869e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00869E"/></marker>
+  <marker id="arr_b97317" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B97317"/></marker>
+  <marker id="arr_2c4a7e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2C4A7E"/></marker>
+  <marker id="arr_7f72ae" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7F72AE"/></marker>
+</defs>
+<rect x="0" y="0" width="1160" height="560" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="28" y="36" font-size="19.5" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real-to-Sim-to-Real Digital Twin &amp; GPU-Parallel Policy Evolution</text>
+<text data-asset-key="e0002" x="28" y="56" font-size="12" font-weight="normal" fill="#5B6B82" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">3D Gaussian Splatting Scene Reconstruction, System Identification, 4096-Env RL Rollouts, and Zero-Shot Deployment</text>
+<rect data-asset-key="e0003" x="944" y="18" width="188" height="28" rx="14.0" fill="#F1EEF9" stroke="#7F72AE" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1038.0" y="36.025" font-size="11.5" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Embodied · Real2Sim2Real</text>
+<rect data-asset-key="e0005" x="28" y="92" width="344" height="396" rx="12" fill="#F5FBF8" stroke="#2A9D78" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="79" width="266.79999999999995" height="24" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="177.39999999999998" y="95.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Physical World Domain (Real)</text>
+<rect data-asset-key="e0008" x="48" y="128" width="304" height="102" rx="10" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0009" x="200.0" y="152" font-size="13" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real-World Multi-View Capture</text>
+<text data-asset-key="e0010" x="200.0" y="172" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Handheld / Robot RGB-D Scan</text>
+<text data-asset-key="e0011" x="200.0" y="190" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Articulated Object Mesh + 3DGS</text>
+<text data-asset-key="e0012" x="200.0" y="208" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Only 20 Human Demos Needed</text>
+<rect data-asset-key="e0013" x="48" y="250" width="304" height="102" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.4"/>
+<text data-asset-key="e0014" x="200.0" y="274" font-size="13" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real-Time Robot Rollout</text>
+<text data-asset-key="e0015" x="200.0" y="294" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">50 Hz On-Robot Policy Execution</text>
+<text data-asset-key="e0016" x="200.0" y="312" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Logs Failure Trajectories &amp; Contact</text>
+<rect data-asset-key="e0017" x="48" y="372" width="304" height="96" rx="10" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4"/>
+<rect data-asset-key="e0018" x="78" y="436" width="36" height="7" rx="3" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<path data-asset-key="e0019" d="M 92 436 L 86 418" fill="none" stroke="#00869E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0020" d="M 86 418 L 106 408" fill="none" stroke="#00869E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path data-asset-key="e0021" d="M 106 408 L 114 417" fill="none" stroke="#00869E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle data-asset-key="e0022" cx="86" cy="418" r="4" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<circle data-asset-key="e0023" cx="106" cy="408" r="3.8" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0024" x="230" y="406" font-size="13.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Physical Testbed</text>
+<text data-asset-key="e0025" x="230" y="426" font-size="11.5" font-weight="normal" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zero-Shot Success 89.4% ↑</text>
+<text data-asset-key="e0026" x="230" y="444" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Auto-Triggered Self-Heal</text>
+<path data-asset-key="e0027" d="M 200 352 L 200 370" fill="none" stroke="#2A9D78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<rect data-asset-key="e0028" x="412" y="108" width="336" height="156" rx="14" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.7"/>
+<text data-asset-key="e0029" x="580" y="134" font-size="14" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real -&gt; Sim Grounding Bridge</text>
+<rect data-asset-key="e0030" x="430" y="148" width="144" height="96" rx="10" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0031" x="502.0" y="172" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3DGS Visual Twin</text>
+<text data-asset-key="e0032" x="502.0" y="192.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Photorealistic</text>
+<text data-asset-key="e0033" x="502.0" y="209.5" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Lighting &amp; Tex.</text>
+<text data-asset-key="e0034" x="502.0" y="227.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Novel Views</text>
+<rect data-asset-key="e0035" x="586" y="148" width="144" height="96" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0036" x="658.0" y="172" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Diff. System ID</text>
+<text data-asset-key="e0037" x="658.0" y="192.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Friction &amp; Mass</text>
+<text data-asset-key="e0038" x="658.0" y="209.5" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Joint Damping</text>
+<text data-asset-key="e0039" x="658.0" y="227.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Contact Stiff.</text>
+<rect data-asset-key="e0040" x="412" y="316" width="336" height="156" rx="14" fill="#F3EFFB" stroke="#7F72AE" stroke-width="1.7"/>
+<text data-asset-key="e0041" x="580" y="342" font-size="14" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Sim -&gt; Real Transfer Bridge</text>
+<rect data-asset-key="e0042" x="430" y="356" width="144" height="96" rx="10" fill="#FFFFFF" stroke="#7F72AE" stroke-width="1.4"/>
+<text data-asset-key="e0043" x="502.0" y="380" font-size="12" font-weight="700" fill="#5B4B8A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Domain Random.</text>
+<text data-asset-key="e0044" x="502.0" y="400.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Camera &amp; Force</text>
+<text data-asset-key="e0045" x="502.0" y="417.5" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Latency Jitter</text>
+<text data-asset-key="e0046" x="502.0" y="435.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Texture Perturb</text>
+<rect data-asset-key="e0047" x="586" y="356" width="144" height="96" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0048" x="658.0" y="380" font-size="12" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Student Distill.</text>
+<text data-asset-key="e0049" x="658.0" y="400.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Teacher -&gt; RGB</text>
+<text data-asset-key="e0050" x="658.0" y="417.5" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Residual Adapt.</text>
+<text data-asset-key="e0051" x="658.0" y="435.0" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">No Privileged</text>
+<rect data-asset-key="e0052" x="464" y="276" width="232" height="28" rx="14.0" fill="#FFFFFF" stroke="#00869E" stroke-width="1.3"/>
+<text data-asset-key="e0053" x="580.0" y="294.025" font-size="11.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Sim-Real Gap Minimized ↓</text>
+<rect data-asset-key="e0054" x="788" y="92" width="344" height="396" rx="12" fill="#F3FAFC" stroke="#00869E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0055" x="804" y="79" width="275.4" height="24" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.1"/>
+<text data-asset-key="e0056" x="941.7" y="95.5" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Digital Twin Domain (GPU Sim)</text>
+<rect data-asset-key="e0057" x="808" y="128" width="304" height="106" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<rect data-asset-key="e0058" x="809" y="129" width="302" height="30" rx="9" fill="#CBEBF2" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0059" d="M 808 159 L 1112 159" fill="none" stroke="#00869E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0060" x="960.0" y="149" font-size="13" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">4096x Parallel Physics Envs</text>
+<text data-asset-key="e0061" x="960.0" y="180" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Isaac Lab / MuJoCo Warp</text>
+<text data-asset-key="e0062" x="960.0" y="198" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Contact-Rich Rigid &amp; Soft Sim</text>
+<text data-asset-key="e0063" x="960.0" y="216" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">10^6 Env Steps / Min ↑</text>
+<rect data-asset-key="e0064" x="808" y="254" width="304" height="102" rx="10" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4"/>
+<text data-asset-key="e0065" x="960.0" y="278" font-size="13" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Curriculum RL &amp; World Model</text>
+<text data-asset-key="e0066" x="960.0" y="298" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Auto-Generated Corner Cases</text>
+<text data-asset-key="e0067" x="960.0" y="316" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Privileged State Teacher Policy</text>
+<rect data-asset-key="e0068" x="808" y="376" width="304" height="92" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<text data-asset-key="e0069" x="960.0" y="400" font-size="13" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Offline-to-Online Buffer</text>
+<text data-asset-key="e0070" x="960.0" y="420" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Mixes Real Failures + Sim Data</text>
+<text data-asset-key="e0071" x="960.0" y="438" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Continual Policy Self-Improvement</text>
+<path data-asset-key="e0072" d="M 960 234 L 960 252" fill="none" stroke="#00869E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0073" d="M 960 356 L 960 374" fill="none" stroke="#B97317" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b97317)"/>
+<path data-asset-key="e0074" d="M 372 184 L 410 184" fill="none" stroke="#2C4A7E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<path data-asset-key="e0075" d="M 748 184 L 786 184" fill="none" stroke="#00869E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<path data-asset-key="e0076" d="M 786 394 L 750 394" fill="none" stroke="#7F72AE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_7f72ae)"/>
+<path data-asset-key="e0077" d="M 410 394 L 374 394" fill="none" stroke="#2A9D78" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<rect data-asset-key="e0078" x="28" y="512" width="1104" height="28" rx="7" fill="#F7FAFD" stroke="#D8E2EE" stroke-width="1.0"/>
+<text data-asset-key="e0079" x="580" y="530.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Closed Evolution Cycle:  Real Capture -&gt; 3DGS + SysID -&gt; 4096-Env RL -&gt; Distilled Student -&gt; Real Failure Mining -&gt; Next Iteration</text>
+</svg>

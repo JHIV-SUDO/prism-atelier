@@ -2041,7 +2041,7 @@
    currentPresetId = presets.palettes[0].id;
    renderPresetUI();
    await listProjects();
-   const targetAsset = q.get('asset') || 'VA-103';
+   const targetAsset = q.get('asset') || 'PA-001';
    await openCloudAsset(targetAsset);
    status(`云端精修模式已就绪（已载入 ${targetAsset}）· 支持一键换肤、改字、色盲校验与导出 PNG/SVG。`);
   }

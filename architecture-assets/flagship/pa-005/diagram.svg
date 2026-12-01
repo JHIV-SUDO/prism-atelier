@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" width="1160" height="560">
+<defs>
+  <marker id="arr_00869e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#00869E"/></marker>
+  <marker id="arr_e0583a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#E0583A"/></marker>
+  <marker id="arr_2c4a7e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2C4A7E"/></marker>
+  <marker id="arr_2a9d78" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2A9D78"/></marker>
+</defs>
+<rect x="0" y="0" width="1160" height="560" fill="#FFFFFF"/>
+<text data-asset-key="e0001" x="28" y="36" font-size="19" font-weight="700" fill="#1E293B" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Safety-Critical Model Predictive Control with Control Barrier Function (CBF-QP) Filter</text>
+<text data-asset-key="e0002" x="28" y="56" font-size="12" font-weight="normal" fill="#5B6B82" text-anchor="start" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">Receding-Horizon Trajectory Optimization, Minimally Invasive Safety Projection, and Forward Invariance Guarantee</text>
+<rect data-asset-key="e0003" x="946" y="18" width="186" height="28" rx="14.0" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.3"/>
+<text data-asset-key="e0004" x="1039.0" y="36.2" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Control · Automatica</text>
+<rect data-asset-key="e0005" x="28" y="88" width="224" height="370" rx="12" fill="#F7FAFD" stroke="#2C4A7E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0006" x="44" y="75" width="196" height="24" rx="12" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.1"/>
+<text data-asset-key="e0007" x="142.0" y="91.5" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">1. Reference &amp; Perception</text>
+<rect data-asset-key="e0008" x="44" y="122" width="192" height="100" rx="10" fill="#EDF3FA" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0009" x="140.0" y="146" font-size="13" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Reference Trajectory</text>
+<text data-asset-key="e0010" x="140.0" y="166" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Desired x_ref(t:t+N)</text>
+<text data-asset-key="e0011" x="140.0" y="184" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Terminal Cost V_f(x_N)</text>
+<text data-asset-key="e0012" x="140.0" y="202" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Task Objectives</text>
+<rect data-asset-key="e0013" x="44" y="238" width="192" height="98" rx="10" fill="#FDECE8" stroke="#E0583A" stroke-width="1.4"/>
+<text data-asset-key="e0014" x="140.0" y="262" font-size="13" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Obstacle &amp; Hazard Map</text>
+<text data-asset-key="e0015" x="140.0" y="282" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Signed Distance h(x)</text>
+<text data-asset-key="e0016" x="140.0" y="300" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Dynamic Safety Margin</text>
+<text data-asset-key="e0017" x="140.0" y="318" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real-Time LiDAR / Env</text>
+<rect data-asset-key="e0018" x="44" y="352" width="192" height="88" rx="10" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.4"/>
+<text data-asset-key="e0019" x="140.0" y="376" font-size="13" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Moving-Horizon Est.</text>
+<text data-asset-key="e0020" x="140.0" y="396" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">State x_hat(t) Update</text>
+<text data-asset-key="e0021" x="140.0" y="414" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Uncertainty Tube Delta</text>
+<rect data-asset-key="e0022" x="286" y="88" width="502" height="370" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0023" x="302" y="75" width="430.2" height="24" rx="12" fill="#FFFFFF" stroke="#00869E" stroke-width="1.1"/>
+<text data-asset-key="e0024" x="517.1" y="91.5" font-size="12" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">2. Receding-Horizon NMPC + CBF-QP Safety Filter</text>
+<rect data-asset-key="e0025" x="306" y="118" width="462" height="120" rx="10" fill="#E0F4F8" stroke="#00869E" stroke-width="1.4"/>
+<rect data-asset-key="e0026" x="307" y="119" width="460" height="30" rx="9" fill="#CBEBF2" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0027" d="M 306 149 L 768 149" fill="none" stroke="#00869E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0028" x="537.0" y="139" font-size="13.5" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Nominal Nonlinear MPC (Horizon N)</text>
+<text data-asset-key="e0029" x="537.0" y="170.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">min_{u_0:N-1}  Sum_{k=0}^{N-1} ||x_k - x_ref||_Q^2 + ||u_k||_R^2 + V_f(x_N)</text>
+<text data-asset-key="e0030" x="537.0" y="188.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">s.t.  x_{k+1} = f_d(x_k, u_k),   u_min &lt;= u_k &lt;= u_max</text>
+<text data-asset-key="e0031" x="537.0" y="207.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Warm-Start SQP Solver -&gt; Nominal Control u_nom(t)</text>
+<path data-asset-key="e0032" d="M 537 238 L 537 274" fill="none" stroke="#00869E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<rect data-asset-key="e0033" x="552" y="245" width="96" height="22" rx="11" fill="#FFFFFF" stroke="#00869E" stroke-width="1.0"/>
+<text data-asset-key="e0034" x="600" y="260" font-size="11" font-weight="700" fill="#00697B" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">u_nom(t)</text>
+<rect data-asset-key="e0035" x="306" y="276" width="462" height="162" rx="10" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.8"/>
+<rect data-asset-key="e0036" x="307" y="277" width="460" height="30" rx="9" fill="#D2EFE4" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0037" d="M 306 307 L 768 307" fill="none" stroke="#2A9D78" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0038" x="537.0" y="297" font-size="13.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">CBF-QP Minimally Invasive Safety Filter</text>
+<text data-asset-key="e0039" x="537.0" y="328.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">u*(t) = argmin_u  0.5 || u - u_nom(t) ||_2^2 + p * delta^2</text>
+<text data-asset-key="e0040" x="537.0" y="346.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">CBF Constraint:  L_f h(x) + L_g h(x) u + alpha(h(x)) &gt;= 0</text>
+<text data-asset-key="e0041" x="537.0" y="365.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">CLF Stability:   L_f V(x) + L_g V(x) u + gamma V(x) &lt;= delta</text>
+<text data-asset-key="e0042" x="537.0" y="383.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Solved in &lt; 0.8 ms via Active-Set QP · Guaranteed Forward Invariance</text>
+<rect data-asset-key="e0043" x="822" y="88" width="310" height="370" rx="12" fill="#F7FAFD" stroke="#2A9D78" stroke-width="1.4" stroke-dasharray="6 4"/>
+<rect data-asset-key="e0044" x="838" y="75" width="282" height="24" rx="12" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.1"/>
+<text data-asset-key="e0045" x="979.0" y="91.5" font-size="12" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">3. Invariance Geometry &amp; Plant</text>
+<rect data-asset-key="e0046" x="840" y="118" width="274" height="168" rx="10" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.3"/>
+<text data-asset-key="e0047" x="977.0" y="137" font-size="11.5" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Safe Set C = {x : h(x) &gt;= 0}</text>
+<ellipse data-asset-key="e0048" cx="963.3" cy="212.08" rx="98.64" ry="50.4" fill="#EAF7F2" stroke="#2A9D78" stroke-width="1.6"/>
+<circle data-asset-key="e0049" cx="1053.72" cy="183.51999999999998" r="20" fill="#FDECE8" stroke="#E0583A" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text data-asset-key="e0050" x="1053.72" y="186.88" font-size="9.5" font-weight="700" fill="#AF381E" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">h &lt; 0</text>
+<path data-asset-key="e0051" d="M 864 262 Q 987.96 215.44 1042.76 188.56" fill="none" stroke="#E0583A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#arr_e0583a)"/>
+<path data-asset-key="e0052" d="M 864 262 Q 955.08 228.88 1020.84 238.95999999999998" fill="none" stroke="#00869E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_00869e)"/>
+<text data-asset-key="e0053" x="966.04" y="276" font-size="9.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Nominal u_nom (red) -&gt; Safe u* (teal)</text>
+<rect data-asset-key="e0054" x="840" y="304" width="274" height="134" rx="10" fill="#FEF6E7" stroke="#B97317" stroke-width="1.4"/>
+<rect data-asset-key="e0055" x="841" y="305" width="272" height="30" rx="9" fill="#FDE8C4" stroke="none" stroke-width="0"/>
+<path data-asset-key="e0056" d="M 840 335 L 1114 335" fill="none" stroke="#B97317" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text data-asset-key="e0057" x="977.0" y="325" font-size="13" font-weight="700" fill="#9E6110" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Nonlinear Control-Affine Plant</text>
+<text data-asset-key="e0058" x="977.0" y="356.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">dx/dt = f(x) + g(x) u*(t) + w(t)</text>
+<text data-asset-key="e0059" x="977.0" y="374.5" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Zero Constraint Violations (100%)</text>
+<text data-asset-key="e0060" x="977.0" y="393.0" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Real-Time Control Loop (200 Hz)</text>
+<path data-asset-key="e0061" d="M 252 172 L 304 172" fill="none" stroke="#2C4A7E" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2c4a7e)"/>
+<path data-asset-key="e0062" d="M 252 288 L 304 344" fill="none" stroke="#E0583A" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_e0583a)"/>
+<path data-asset-key="e0063" d="M 768 370 L 838 370" fill="none" stroke="#2A9D78" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_2a9d78)"/>
+<rect data-asset-key="e0064" x="780" y="344" width="52" height="22" rx="10" fill="#FFFFFF" stroke="#2A9D78" stroke-width="1.0"/>
+<text data-asset-key="e0065" x="806" y="359" font-size="11" font-weight="700" fill="#167A5A" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-style="italic">u*(t)</text>
+<path data-asset-key="e0066" d="M 977 438 L 977 498 L 140 498 L 140 442" fill="none" stroke="#2C4A7E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arr_2c4a7e)"/>
+<rect data-asset-key="e0067" x="448" y="484" width="268" height="28" rx="14" fill="#FFFFFF" stroke="#2C4A7E" stroke-width="1.2"/>
+<text data-asset-key="e0068" x="582" y="502.5" font-size="12" font-weight="700" fill="#1B3562" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Measured State Feedback x(t), y(t)</text>
+<rect data-asset-key="e0069" x="28" y="524" width="1104" height="24" rx="6" fill="#F7FAFD" stroke="#D8E2EE" stroke-width="1.0"/>
+<text data-asset-key="e0070" x="580" y="540" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle" font-family="Arial, 'Segoe UI', 'Microsoft YaHei', sans-serif">Safety Guarantees:  Forward Invariance of Safe Set C   |   Recursive Feasibility   |   Input-to-State Stability (ISS) under Bounded w(t)</text>
+</svg>
