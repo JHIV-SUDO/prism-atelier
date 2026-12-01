@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>PRISM Atelier · 在线论文架构精修工作室</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="frontend/style.css">
+  <link rel="stylesheet" href="frontend/architecture-editor.css">
+  <link rel="stylesheet" href="frontend/academic-studio.css">
+  <script defer src="frontend/theme-switcher.js"></script>
+  <script defer src="frontend/architecture-editor.js"></script>
+</head>
+<body class="arch-editor-page cloud-arch-home cloud-static-mode">
+  <!-- Precision Machado (2009) CVD & Print Grayscale SVG Filters -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none">
+    <defs>
+      <filter id="ac-cvd-deuteranopia">
+        <feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0  0.280085 0.672501 0.047413 0 0  -0.011820 0.042940 0.968881 0 0  0 0 0 1 0"/>
+      </filter>
+      <filter id="ac-cvd-protanopia">
+        <feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0  0.114503 0.786281 0.099216 0 0  -0.003882 -0.048116 1.051998 0 0  0 0 0 1 0"/>
+      </filter>
+      <filter id="ac-cvd-grayscale">
+        <feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 29,26 3,26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><polygon points="16,3 29,26 16,20" fill="currentColor" opacity="0.22"/><line x1="16" y1="3" x2="16" y2="26" stroke="currentColor" stroke-width="1.6" opacity="0.75"/></svg>
+      <span>PRISM Atelier<span class="brand-caption">在线架构精修工作室</span></span>
+    </a>
+    <nav class="topnav">
+      <a href="figures.html">数据图库</a>
+      <a href="index.html">架构图库</a>
+      <a class="active" href="architecture-editor.html">架构精修</a>
+      <a id="architecture-agent-link" class="local-only-nav" href="architecture-agent.html">架构图 Agent →</a>
+    </nav>
+    <span class="mono" id="runtime-mode-pill">ACADEMIC / STUDIO</span>
+  </header>
+
+  <div class="editor-bar">
+    <div style="min-width:0;flex:1">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <b id="project-title">架构图编辑工作台</b>
+        <button id="rename-project" type="button" hidden style="padding:2px 7px;font-size:11px;border:1px solid var(--line);border-radius:5px" title="重命名项目">✎</button>
+        <span id="print-ruler" class="ac-print-ruler" hidden></span>
+      </div>
+      <small id="status" role="status" aria-live="polite">正在初始化工作室…</small>
+    </div>
+    <div class="actions">
+      <button id="undo" disabled title="撤销 (Ctrl+Z)">↶ 撤销</button>
+      <button id="redo" disabled title="重做 (Ctrl+Y)">↷ 重做</button>
+      <button id="save" class="primary" disabled>保存</button>
+      <select id="format" aria-label="导出格式">
+        <option value="svg">SVG 矢量图</option>
+        <option value="png">PNG 高清图</option>
+        <option value="pdf">PDF 矢量图</option>
+        <option value="pptx">原生可编辑 PPTX</option>
+        <option value="zip">完整交付包（PPTX / 字体 / 源码）</option>
+      </select>
+      <button id="export" disabled>导出 ↗</button>
+    </div>
+  </div>
+
+  <div class="editor-grid" data-mobile-pane="props">
+    <aside class="module-pane">
+      <label class="ac-upload-drop" id="import-svg-drop" title="支持导入 draw.io / Matplotlib / Inkscape / Illustrator 导出的论文架构 SVG">
+        ↑ 导入我的论文 SVG
+        <input id="import-svg-input" type="file" accept=".svg,image/svg+xml" hidden>
+      </label>
+      <div class="pane-title">模块层级 <span id="module-count"></span></div>
+      <div class="selection-controls">
+        <label><input type="checkbox" id="objects"> 单个图元模式</label>
+        <small>点击选中 · Shift 多选 · 双击文字直接改<br>拖动 / 方向键微调 · 空格拖动平移画布</small>
+      </div>
+      <input id="filter" type="search" placeholder="搜索模块、编号或文字" aria-label="搜索模块">
+      <div id="modules"></div>
+      <details class="projects" open>
+        <summary>已保存项目</summary>
+        <div id="projects"></div>
+      </details>
+    </aside>
+
+    <main class="canvas-pane">
+      <div class="canvas-tools">
+        <div class="ac-align-bar" id="align-bar" aria-label="多选对齐与分布" style="padding-left:0;border-left:0">
+          <button type="button" data-align="left" title="左对齐" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="1.5" height="12"/><rect x="5" y="3.5" width="9" height="3.5" rx="0.8"/><rect x="5" y="9" width="6" height="3.5" rx="0.8"/></svg></button>
+          <button type="button" data-align="centerX" title="水平居中" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="7.25" y="1.5" width="1.5" height="13"/><rect x="3" y="3.5" width="10" height="3.5" rx="0.8"/><rect x="4.5" y="9" width="7" height="3.5" rx="0.8"/></svg></button>
+          <button type="button" data-align="right" title="右对齐" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="12.5" y="2" width="1.5" height="12"/><rect x="2" y="3.5" width="9" height="3.5" rx="0.8"/><rect x="5" y="9" width="6" height="3.5" rx="0.8"/></svg></button>
+          <button type="button" data-align="top" title="顶对齐" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="12" height="1.5"/><rect x="3.5" y="5" width="3.5" height="9" rx="0.8"/><rect x="9" y="5" width="3.5" height="6" rx="0.8"/></svg></button>
+          <button type="button" data-align="centerY" title="垂直居中" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1.5" y="7.25" width="13" height="1.5"/><rect x="3.5" y="3" width="3.5" height="10" rx="0.8"/><rect x="9" y="4.5" width="3.5" height="7" rx="0.8"/></svg></button>
+          <button type="button" data-align="bottom" title="底对齐" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="2" y="12.5" width="12" height="1.5"/><rect x="3.5" y="2" width="3.5" height="9" rx="0.8"/><rect x="9" y="5" width="3.5" height="6" rx="0.8"/></svg></button>
+          <button type="button" data-align="distX" title="水平等距分布 (≥3项)" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="1.5" height="12"/><rect x="12.5" y="2" width="1.5" height="12"/><rect x="6" y="4" width="4" height="8" rx="0.8"/></svg></button>
+          <button type="button" data-align="distY" title="垂直等距分布 (≥3项)" disabled><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="12" height="1.5"/><rect x="2" y="12.5" width="12" height="1.5"/><rect x="4" y="6" width="8" height="4" rx="0.8"/></svg></button>
+        </div>
+        <div class="ac-canvas-controls">
+          <select id="print-profile" aria-label="期刊印刷栏宽模拟" title="按真实论文栏宽模拟缩印视觉与物理字号">
+            <option value="free">自由适配</option>
+            <option value="ieee-double">IEEE 双栏 (7.16")</option>
+            <option value="ieee-single">IEEE 单栏 (3.48")</option>
+            <option value="nature-double">Nature 双栏 (183mm)</option>
+            <option value="nature-single">Nature 单栏 (89mm)</option>
+            <option value="pptx-12in">12" PPT (0.55×)</option>
+          </select>
+          <select id="vision-sim" aria-label="色盲与打印模拟" title="使用 Machado (2009) 矩阵检查色盲可读性与灰度打印效果">
+            <option value="normal">正常视觉</option>
+            <option value="deuteranopia">绿色盲 Deuteranopia</option>
+            <option value="protanopia">红色盲 Protanopia</option>
+            <option value="grayscale">灰度打印</option>
+          </select>
+          <label style="display:inline-flex;align-items:center;gap:4px;font-size:11px;cursor:pointer" title="拖动时吸附 4px 网格">
+            <input type="checkbox" id="snap-grid"> 吸附
+          </label>
+          <button id="zoom-out" aria-label="缩小">−</button>
+          <span id="zoom-label">100%</span>
+          <button id="zoom-in" aria-label="放大">＋</button>
+          <button id="fit">适配</button>
+        </div>
+      </div>
+
+      <div id="viewport" tabindex="0" aria-label="架构图编辑画布">
+        <div id="drawing"></div>
+        <div id="empty">
+          <div style="font-size:34px;color:var(--accent)">◈</div>
+          <h2>顶刊论文架构图精修工作室</h2>
+          <p>打开内置 196 套顶刊结构，或直接拖入你自己的论文 `.svg` 架构图进行换肤、对齐与出版质检。</p>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px">
+            <a href="index.html">浏览 196 套架构图库 →</a>
+            <button type="button" id="empty-import-svg" class="primary" style="padding:9px 18px;border-radius:6px;font-size:13px">↑ 导入本地论文 SVG</button>
+          </div>
+          <div class="ac-quick-demos" id="quick-demos">
+            <span>快速试用：</span>
+            <button type="button" data-demo-asset="VA-103">VA-103 调度总览</button>
+            <button type="button" data-demo-asset="VA-001">VA-001 网络放大</button>
+            <button type="button" data-demo-asset="VA-002">VA-002 推导流水线</button>
+            <button type="button" data-demo-asset="VA-003">VA-003 多机制平台</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="canvas-foot">
+        <span id="selection-info" style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">从架构图库打开资源，或导入本地论文 SVG</span>
+        <span id="foot-metrics" class="mono" style="white-space:nowrap;flex-shrink:0"></span>
+      </div>
+
+      <!-- Mobile-only Drawer Switcher -->
+      <div class="ac-mobile-drawer-tabs" id="mobile-drawer-tabs" role="tablist" aria-label="移动端工具面板切换">
+        <button type="button" data-mobile-tab="props" class="active">换肤与样式</button>
+        <button type="button" data-mobile-tab="qa">顶刊质检 <span id="qa-badge-mobile" class="ac-badge">0</span></button>
+        <button type="button" data-mobile-tab="modules">模块与导入</button>
+      </div>
+    </main>
+
+    <aside class="properties">
+      <div class="ac-subtabs" role="tablist" aria-label="检查器模式">
+        <button type="button" id="tab-btn-props" class="active" role="tab" aria-selected="true">样式与换肤</button>
+        <button type="button" id="tab-btn-qa" role="tab" aria-selected="false">顶刊质检 <span id="qa-badge" class="ac-badge">0</span></button>
+      </div>
+
+      <div id="panel-props">
+        <div class="ac-card-box">
+          <h4>顶刊学术色系预设</h4>
+          <select id="preset-select" aria-label="选择顶刊学术色系" style="width:100%;margin-bottom:8px"></select>
+          <div id="preset-subtitle" style="font-size:10.5px;color:var(--muted);margin-bottom:8px;line-height:1.45"></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+            <button type="button" id="recolor-all" disabled title="将整图色块自动重映射为当前顶刊学术色板（可撤销）">整图学术换肤</button>
+            <button type="button" id="flatten-ai" disabled title="清除重投影/滤镜并柔化刺眼深黑色块，呈现 Flat Academic 质感（可撤销）">扁平学术净化</button>
+          </div>
+        </div>
+
+        <div class="pane-title" style="margin-bottom:6px">当前选中</div>
+        <p id="property-hint" style="margin-top:0">点击画布或左侧模块开始编辑。</p>
+
+        <div id="property-controls" hidden>
+          <div class="ac-card-box">
+            <h4>一键应用色板角色（当前选中）</h4>
+            <div id="role-buttons" class="ac-role-grid"></div>
+          </div>
+
+          <div class="ac-card-box">
+            <h4>
+              精细样式与排版
+              <button type="button" id="toggle-hidden" style="padding:2px 7px;font-size:10.5px">隐藏/显示</button>
+            </h4>
+            <div class="ac-style-grid">
+              <label>填充色 Fill
+                <div class="ac-color-row">
+                  <input type="color" id="style-fill-picker" value="#e0f4f8">
+                  <input type="text" id="style-fill" placeholder="#E0F4F8 / none">
+                </div>
+              </label>
+              <label>边框色 Stroke
+                <div class="ac-color-row">
+                  <input type="color" id="style-stroke-picker" value="#00869e">
+                  <input type="text" id="style-stroke" placeholder="#00869E / none">
+                </div>
+              </label>
+              <label>线宽 Stroke Width
+                <input type="number" id="style-sw" min="0" max="30" step="0.1" placeholder="1.5">
+              </label>
+              <label>虚线边框 Dash
+                <select id="style-dash">
+                  <option value="">保持原样</option>
+                  <option value="none">实线 Solid</option>
+                  <option value="5 3">虚线 5 3（外框）</option>
+                  <option value="6 4">长虚线 6 4</option>
+                  <option value="2 2">点虚线 2 2</option>
+                </select>
+              </label>
+              <label>字号 Font Size
+                <input type="number" id="style-fs" min="4" max="120" step="0.5" placeholder="自动">
+              </label>
+              <label>字重 Font Weight
+                <select id="style-fw">
+                  <option value="">保持原样</option>
+                  <option value="400">Regular (400)</option>
+                  <option value="600">SemiBold (600)</option>
+                  <option value="bold">Bold (700)</option>
+                </select>
+              </label>
+              <label>学术字体 Font Family
+                <select id="style-ff">
+                  <option value="">保持原字体</option>
+                  <option value="Times New Roman, serif">Times New Roman</option>
+                  <option value="Arial, Helvetica, sans-serif">Arial / Nature</option>
+                  <option value="MiSans, Microsoft YaHei, sans-serif">MiSans / 中文</option>
+                  <option value="STIX Two Text, Cambria Math, serif">STIX / 公式衬线</option>
+                </select>
+              </label>
+              <label>透明度 Opacity
+                <input type="number" id="style-opacity" min="0" max="1" step="0.05" placeholder="1.0">
+              </label>
+            </div>
+            <div style="font-size:10px;color:var(--muted);margin-bottom:4px">线宽金字塔快捷档位 (pt)：</div>
+            <div id="lw-pills" class="ac-lw-pills"></div>
+            <div style="display:flex;gap:6px;margin-top:9px">
+              <button type="button" id="apply-style" class="primary" style="flex:1">应用样式</button>
+              <button type="button" id="reset-style-sel" title="恢复选中项的原始颜色与字体">还原样式</button>
+            </div>
+          </div>
+
+          <h3>精确位移</h3>
+          <div class="move-fields">
+            <label>ΔX <input id="dx" type="number" value="0" step="1"></label>
+            <label>ΔY <input id="dy" type="number" value="0" step="1"></label>
+          </div>
+          <button id="move" style="width:100%">应用位移</button>
+          <small>单位为 SVG 画布坐标。</small>
+
+          <h3>文字标签（支持快捷插入 ↑ / ↓）</h3>
+          <div id="labels"></div>
+          <small>只替换所改标签；双击画布文字也可直接就地修改。</small>
+        </div>
+
+        <hr>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <button id="backup" disabled>下载本地编辑备份 (.json)</button>
+          <label class="restore-label">恢复编辑备份 <input type="file" id="restore" accept=".json"></label>
+          <small style="margin-top:0">备份包含全部位置、文字与学术样式修改，恢复后支持撤销。</small>
+        </div>
+        <div id="download-result"></div>
+      </div>
+
+      <div id="panel-qa" hidden>
+        <div class="ac-qa-summary">
+          <div class="ac-qa-stat" id="qa-stat-font"><strong id="qa-min-pt">—</strong><span>最小字号(pt)</span></div>
+          <div class="ac-qa-stat" id="qa-stat-issues"><strong id="qa-issue-count">0</strong><span>待修门禁</span></div>
+          <div class="ac-qa-stat"><strong id="qa-text-count">0</strong><span>文字图元</span></div>
+        </div>
+        <div class="ac-card-box">
+          <h4>一键学术门禁修复</h4>
+          <div style="display:grid;gap:6px">
+            <button type="button" id="qa-fix-dashes" disabled>一键清理全部禁用破折号 (--/–/—)</button>
+            <button type="button" id="qa-fix-fonts" disabled>一键将过小文字提升至印刷 ≥7.2 pt</button>
+            <button type="button" id="qa-fix-contrast" disabled>一键校准低对比度文字为深墨 #1E293B</button>
+            <button type="button" id="qa-fix-shadows" disabled>一键移除重投影与滤镜 (Flat Academic)</button>
+          </div>
+          <small id="qa-basis-note" style="margin-top:6px">当前按 IEEE/CVPR 双栏 (7.16") 缩印校准物理字号。</small>
+        </div>
+        <div id="qa-list"></div>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
